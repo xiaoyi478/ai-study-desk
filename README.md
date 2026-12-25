@@ -166,6 +166,13 @@ python tools/study.py kb config --clear                    # 清除 AI 配置
 - **公开仓库**：本仓库可作为公开项目发布。根目录 [LICENSE](<LICENSE>) 为原文与知识内容的 CC BY-NC-SA 4.0 许可，[LICENSE-CODE](<LICENSE-CODE>) 为自写脚本/看板代码的 MIT 许可，[NOTICE.md](<NOTICE.md>) 给出署名、修改说明与商业使用提示。原文仓库、笔记、计划、知识容器与截图均已保留来源链接，请勿移除署名或用于商业用途。
 - **公开前的隐私检查**：`data/ai_config.json`（API Key）、`data/knowledge.backup-*.json` 与 `archive/*.zip` 已在 `.gitignore` 中排除。当前已提交的是初始干净状态；开始记录个人学习后，如果不想公开「我的学习笔记」、打卡进度与看板快照，请按 `.gitignore` 注释取消跟踪 `data/progress.json`、`dashboard/data.js`、`学习记录/我的学习笔记.md`；知识容器里的「我的理解」如需保密，也请先导出/清理 `data/knowledge.json` 与 `知识容器/`。
 
+## 反爬与公开范围
+
+- **GitHub 仓库页面无法可靠反爬**：仓库页由 GitHub 控制，公开仓库根目录的 `robots.txt` 对 `github.com/<user>/<repo>` 页面不起作用；搜索引擎仍可能收录仓库。要确保项目不被爬取/收录，唯一可靠方式是把仓库设为 **Private**（Settings → General → Danger Zone → Change visibility），或仅在本机/内网使用。
+- **本仓库已做的补充措施**（适用于部署到自建站点 / GitHub Pages 时）：根目录 [robots.txt](<robots.txt>) 禁止抓取；看板与阅读页加入 `<meta name="robots" content="noindex, nofollow, noarchive">`；本地服务所有响应带 `X-Robots-Tag: noindex, nofollow, noarchive`。这些措施**不能**阻止 GitHub 仓库页被索引。
+- **本地看板只监听 `127.0.0.1`**，默认不暴露到局域网/公网；不要用内网穿透或公网反向代理直接暴露它，除非你明确要公开并已做好访问控制。
+- 如仓库已经公开并被收录，改为 Private 后可在 Google Search Console / Bing Webmaster 提交移除请求；GitHub 自身搜索会随仓库变为私有而移除。
+
 ## 常见问题
 
 **看板打不开 / 端口被占用？**

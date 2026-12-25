@@ -1008,6 +1008,8 @@ def render_reader_page(src, rel):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
 <title>{esc(title)} · AI 学习台</title>
 <script>(function(){{try{{var t=localStorage.getItem('study.theme');if(t)document.documentElement.dataset.theme=t;}}catch(e){{}}}})();</script>
 <link rel="stylesheet" href="/reader.css">
@@ -1037,7 +1039,7 @@ def render_reader_page(src, rel):
 def reader_error_page(message):
     return f"""<!doctype html>
 <html lang="zh-CN">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>无法打开 · AI 学习台</title><link rel="stylesheet" href="/reader.css"></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow, noarchive"><title>无法打开 · AI 学习台</title><link rel="stylesheet" href="/reader.css"></head>
 <body><main class="r-layout"><article class="r-doc"><h1>无法打开这个文档</h1><p>{esc(message)}</p><p><a href="/#/today">返回学习台</a></p></article></main></body>
 </html>"""
 
@@ -1083,6 +1085,8 @@ class StudyHandler(BaseHTTPRequestHandler):
         self.send_header("Content-Type", ctype)
         self.send_header("Content-Length", str(len(data)))
         self.send_header("Cache-Control", "no-store")
+        # 本地看板与阅读页默认不参与搜索引擎索引；如部署到公网，请保持该头并配置 robots.txt
+        self.send_header("X-Robots-Tag", "noindex, nofollow, noarchive")
         if download_name:
             self.send_header("Content-Disposition", 'attachment; filename="%s"' % download_name)
         self.end_headers()
@@ -1111,6 +1115,9 @@ class StudyHandler(BaseHTTPRequestHandler):
                 self.send_response(204)
                 self.send_header("Content-Length", "0")
                 self.end_headers()
+                return
+            if path == "/robots.txt":
+                self._send_text("User-agent: *\nDisallow: /\n", "text/plain; charset=utf-8")
                 return
             if path == "/api/state":
                 with LOCK:

@@ -35,6 +35,7 @@
 - 仓库以**初始干净状态**公开：初始 `data/progress.json` 为空；知识容器包含内置示例概念与示例「我的理解」。
 - `data/ai_config.json`（可能包含 API Key）与 `data/knowledge.backup-*.json` 已通过 `.gitignore` 排除，**不会提交**。如需配置 AI，请复制 `data/ai_config.example.json` 为 `data/ai_config.json` 后填写。
 - 开始记录个人学习后，如果不想公开自己的打卡、笔记、费曼回答和知识容器修改，请按 `.gitignore` 中的提示取消跟踪 `data/progress.json`、`dashboard/data.js`、`学习记录/我的学习笔记.md`，并视情况处理 `data/knowledge.json` 与 `知识容器/`。
+- 爬虫与搜索引擎：GitHub 公开仓库无法用 `robots.txt` / `noindex` 可靠阻止收录；仓库已加入 `robots.txt`、页面 `noindex` 与 `X-Robots-Tag` 作为自建站点/Pages 部署时的补充，但无法覆盖 GitHub 仓库页本身。需要不被爬取时，请将仓库设为 Private 或仅本地使用。
 
 ## 引用
 

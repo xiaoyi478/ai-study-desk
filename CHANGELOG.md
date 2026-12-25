@@ -2,6 +2,13 @@
 
 本项目的更新记录，按日期倒序。每次调整计划、知识库、脚本或界面时，建议在此追加一条。
 
+## 2026-12-25 · 1.3.1 · 反爬补充措施与说明
+
+- 新增根目录 [robots.txt](<robots.txt>)（`Disallow: /`），本地服务新增 `/robots.txt` 路由。
+- 看板 `index.html` 与阅读页/错误页增加 `<meta name="robots" content="noindex, nofollow, noarchive">` 与 `referrer=no-referrer`。
+- 本地服务所有响应增加 `X-Robots-Tag: noindex, nofollow, noarchive`。
+- README 增加「反爬与公开范围」：说明 GitHub 公开仓库无法用 robots/noindex 可靠屏蔽爬虫，唯一可靠方式是设为 Private；上述措施仅对自建站点/Pages 生效。
+
 ## 2026-12-25 · 1.3.0 · 公开仓库初始化
 
 - 初始化 Git 仓库（`main` 分支）；新增 `.gitignore`（排除 API Key 配置、知识容器备份、原始 zip、Python/编辑器缓存）与 `.gitattributes`（统一换行/二进制识别）。
