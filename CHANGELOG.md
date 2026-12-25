@@ -9,6 +9,7 @@
 - 新增 `data/ai_config.example.json`；`data/ai_config.json` 不提交。
 - 同步 README：公开仓库说明、许可与隐私检查、`archive/*.zip` 不入库说明；`archive/README.md` 更新。
 - 当前提交为初始干净状态：84 天计划 / 13 篇知识库 / 63 个概念 159 条关联 / 学习进度为空；初始快照 `ai-guide-main/` 一并提交，共约 1000 个文件、17 MB。
+- 已创建并推送公开 GitHub 仓库：<https://github.com/xiaoyi478/ai-study-desk>（`main` 分支，`origin` 已配置）。
 
 ## 2026-12-25 · 1.2.0 · 知识容器归档分类 + 文件归档与文档同步
 

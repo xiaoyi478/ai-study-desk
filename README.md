@@ -1,5 +1,6 @@
 # AI 学习台 · 个人 AI 知识库与 84 天学习系统
 
+> GitHub 仓库：<https://github.com/xiaoyi478/ai-study-desk>（公开）
 > 根据 [liyupi/ai-guide](https://github.com/liyupi/ai-guide)（程序员鱼皮《Vibe Coding 零基础入门教程》）搭建。
 > 面向**完全零基础、每天可投入 2 小时、想系统掌握 AI 知识与编程**的学习者。
 > 不是资料搬运，而是把原文拆成「每天能照着走」的任务，并配上一个能记录、复习、搜索、把概念连成网络的本地看板。
