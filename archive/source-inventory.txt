@@ -1,0 +1,459 @@
+## . (4 md)
+     7236  AI 编程学习资源.md
+     3393  CONTRIBUTING.md
+    14240  README.md
+     5749  作者.md
+## AI (1 md)
+    30396  README.md
+## AI/AI应用场景 (1 md)
+     3757  README.md
+## AI/AI应用场景/AI + 内容创作 (7 md)
+     1748  3秒让DeepSeek写出爆款小红书.md
+     3472  AI写小说怎么写？deepseek帮你写小说教程.md
+     3838  DeepSeek使用指南：提升公文、新闻与广告文案写作效率的三大技巧 .md
+     3479  人有多大胆，地有多大产：如何用DeepSeek写长篇小说.md
+     6853  如何利用DeepSeek进行高效内容创作.md
+    12068  用DeepSeek做小红书真的太牛了！轻轻松松打造爆款笔记.md
+     3952  用DeepSeek写文章？这4个骚操作让你躺平也能出爆款！（含提示词）.md
+## AI/AI应用场景/AI + 创意设计 (7 md)
+     6388  5 个不得不收藏的 Deepseek 王炸组合！.md
+      971  DeepSeek一句话搞定修图难题.md
+     2256  deepseek+数字人王炸组合使用方法.md
+     6855  和 Deepseek 联手，做个哪吒的乾坤圈视频.md
+     4163  用 deepseek 做 AI 视频，绝了，和抄作业一样简单！.md
+     5113  绝绝子！用deepseek做AI视频，涨粉10W+（附保姆级教程）.md
+     7917  这怕是全网最强的 DeepSeek 图片教程吧，赶紧收藏了！.md
+## AI/AI应用场景/AI + 办公效率 (9 md)
+     5478  DeepSeek R1 + 个人知识库，直接起飞！.md
+     3457  DeepSeek嵌入到Excel，提升10倍工作效率，太牛了！.md
+     2803  DeepSeek配合KIMI，自动生成PPT，感觉自己要失业了！.md
+    10694  WPS里装上deepseek，简直就是办公神器.md
+      630  利用deepseek建立专属销售知识库.md
+     6164  如何用DeepSeek更高效地工作：10个实用技巧.md
+     9941  手把手教你在word中接入deepseek，秒生文档材料.md
+     9528  教师必备DeepSeek使用指南来了！5大教学应用场景+实操案例+隐藏用法.md
+     6405  法律人保姆级deepseek使用指南（附指令版）.md
+## AI/AI应用场景/AI + 理财 (4 md)
+     5563  DeepSeek告诉我：30岁到40岁，一般会拥有这么多的存款.md
+     6594  普通人如何通过炒股买基金赚到100万？.md
+    17765  用DeepSeek搞钱，日赚百万.md
+    16807  用Deepseek回答：如果有100万闲钱，几年内不用，该怎么理财？.md
+## AI/AI应用场景/AI + 编程开发 (6 md)
+    23756  1 分钟生成架构图？程序员 AI 绘图保姆级教程.md
+     7683  3 小时做游戏，10 天狂赚 28 万！程序员用 AI 躺赚？.md
+     5397  DeepSeek接入Python，一般电脑也能飞速跑，确实可以封神了！.md
+     4095  DeepSeek装进VSCode，编程非常丝滑！.md
+     1943  教你用DeepSeek+Clien，从0到1开发一个APP.md
+     2642  💗用 DeepSeek 给对象做个网站，她一定感动坏了.md
+## AI/AI行业资讯/2025-02 (29 md)
+     8358  Anthropic Claude 3.7 Sonnet 发布：推理能力再进化，编码效率突破天际！.md
+     6333  DeepSeek“朋友圈”不断扩围：10家国内外云厂商宣布接入.md
+     8108  DeepSeek“金融朋友圈” 从“争先”到“恐后”，从“好用”到“用好”.md
+     7073  DeepSeek如何搅动AI产业？.md
+     2755  DeepSeek宣布涨价！.md
+    10126  DeepSeek带飞科大讯飞？.md
+    14025  DeepSeek的“服务器繁忙”让所有人抓狂，背后究竟是怎么回事.md
+     6765  DeepSeek被封杀了.md
+     8493  DeepSeek预测：未来10年，就业前景最好的10个专业.md
+     1268  DeepSeek，紧急声明.md
+     3514  README.md
+     3245  vivo与荣耀相继接入DeepSeek：AI深度融合引领手机创新潮流.md
+     1098  vivo官宣：将深度融合满血版DeepSeek.md
+     8559  不在场的DeepSeek，是巴黎AI峰会真正的主角.md
+     9257  争先恐后接入DeepSeek的国产手机，它们的自研大模型怎么办？.md
+     1487  价值千万美元的“AI.com”，会是谁给DeepSeek公司使用的呢.md
+     5321  外资机构看DeepSeek：提振中国股市 机会藏在这些领域.md
+     2153  多家车企接入AI大模型DeepSeek 智能汽车再进一步.md
+     4683  如何利用DeepSeek翻身？抓住AI红利，普通人也能逆袭的3个方向.md
+     5025  日本如何看待Deepseek.md
+     2069  深度求索正在物色韩国人工智能人才，展开确保人才的战争.md
+     8399  清华大学：普通人如何抓住DeepSeek红利2025.md
+     4448  点赞收藏！DeepSeek在GitHub星标量已超OpenAI.md
+     5936  爆冷，DeepSeek出局，苹果AI国行版将与阿里合作.md
+    11327  看短剧、“交朋友”，DeepSeek挤进中老年社交圈.md
+     2117  被DeepSeek刺激到了？文心一言、ChatGPT同时宣布：免费！ .md
+     5266  运营商全面接入DeepSeek意味着什么？.md
+     1905  阿里 Qwen 首个推理模型亮相！.md
+     3577  雷军：钦佩DeepSeek取得的成就，每个人可能都要学习AI知识.md
+## AI/AI行业资讯/2025-03 (20 md)
+     1869  Claude 现已支持网络搜索功能.md
+     3390  DeepSeek-V3 模型更新，各项能力全面进阶.md
+     1573  DeepSeek回答现在能不能入手黄金 将维持高位震荡.md
+     1076  DeepSeek官方辟谣：R2发布为假消息.md
+     1987  Ideogram 正式发布 3.0 版本模型：真实感与创意表现再突破.md
+    27998  Model Context Protocol，看这一篇就够了.md
+    10439  不装了！OpenAI力促特朗普对中国AI下死手，出台“AI出口管制”.md
+    13890  刚刚，GPT-4o 原生图像生成上线，P 图、生图也就一嘴的事.md
+    18607  实测 Manus：首个真干活 AI，中国造（附 50 个用例 + 拆解）.md
+     3831  新推理模型来了！阿里 Qwen Chat 平台已上线“深度思考”功能，支持联网搜索.md
+     4140  用于临床工作流程的新 AI 助手，微软推出 Microsoft Dragon Copilot.md
+     1404  百度推出两款 AI 大模型.md
+     5779  腾讯混元 T1 正式版发布.md
+     3191  谷歌 Gemini 新增 Canvas 与音频概览功能，提升用户生产力.md
+     2904  谷歌发布 Gemini 2.5 人工智能模型，实现复杂思维.md
+    10291  谷歌终于登顶一次了！最强推理模型Gemini 2.5 Pro实测体验，真的有点东西.md
+    11864  跨境电商试练AI，DeepSeek取代了ChatGPT.md
+     5849  阿里开源全新推理模型 QwQ-32B，一台 Mac 就能实现顶级推理能力.md
+     6873  马斯克进军 AI 视频，收购视频生成初创公司，4 人 13 个月打造类 Sora 模型.md
+    14755  高校，为何最快拥抱DeepSeek？.md
+## AI/AI行业资讯/2025-04 (22 md)
+    10128  5 分钟直出 46 页论文！谷歌 Deep Research 完爆 OpenAI，最强 Gemini 2.5 加持.md
+     6890  AI 生态的 USB 接口？阿里、腾讯全面支持 MCP.md
+     9706  Cursor 迎来了强大的对手，Augment Code 实测.md
+     5058  Gemini 2.5 Pro 实测：或将成为最实用的推理模型.md
+    14120  Meta 深夜开源 Llama 4！首次采用 MoE，惊人千万 token 上下文，竞技场超越 DeepSeek.md
+     1250  MiniMax Audio 发布 Speech-02 模型，单次输入支持 20 万字符.md
+     1959  OpenAI 上线“OpenAI 学院”，已提供数十小时免费 AI 学习资源.md
+     8250  Shopify 新标准：将 AI 融入日常工作，已是基本要求.md
+     3082  xAI 再更新，各项能力卓越.md
+    10684  《聪明的机器，复杂的人心》，斯坦福 AI 报告 2025 年版的 12 个信号.md
+     9976  一张照片生成连贯全片！Runway Gen-4 深夜发布，终于捅破 AI 视频多年的天花板.md
+     9791  一张照片生成连贯全片！Runway Gen4 深夜发布，终于捅破 AI 视频多年的天花板.md
+     3685  亚马逊推出 Nova Act：可操控网页浏览器的 AI 智能体.md
+     3667  售价超 7000 元，Meta 想用眼镜取代 iPhone.md
+     7284  实测：阿里云百炼上线「全周期 MCP 服务」，AI 工具一站式托管.md
+     2484  智谱发布 AutoGLM 沉思：首个免费、具备深度研究和操作能力的 AI Agent.md
+     3084  有史以来最大力度！苹果进军医疗，计划明年推出AI医生 - 华尔街见闻.md
+     5230  正式挑战谷歌！OpenAI 上线 ChatGPT 搜索功能.md
+     2733  百度飞桨框架 3.0 正式版发布.md
+     2785  腾讯元宝识图放大招！一次传 10 张图，朋友圈文案、电子书金句全搞定！.md
+     3627  阿里秘密研发新模型将发布，影响力指标成最重要考核.md
+     3290  马云现身阿里云发声！谈科技人员责任：让 AI 更懂人类.md
+## AI/AI行业资讯/2025-05 (2 md)
+    12617  Claude 4炸裂发布！凭什么敢称宇宙最强编程 AI？.md
+    26542  炸裂！Spring AI 1.0 正式发布，让 Java 再次伟大！.md
+## AI/AI行业资讯/2025-06 (10 md)
+     1907  OpenAI 迄今最大交易落地，65 亿美元完成收购前苹果首席设计师 Jony Ive 的初创公司 io.md
+     5408  「库克接班人」官宣退休：苹果二号人物，主导Apple Watch诞生.md
+     2135  上桌！办公小浣熊 · 桌面版全新上线！.md
+     2494  全新AI表格，来了！.md
+    13549  奖励模型也能Scaling！上海AI Lab突破强化学习短板，提出策略判别学习新范式.md
+     2948  微软发布 Phi-4-mini-flash-reasoning 端侧 AI 模型：10 倍吞吐量，推理能力升级.md
+     1138  消息称英伟达最快9月推出中国特供AI芯片 黄仁勋将访问中国.md
+    10895  港股一天敲六个锣！“仓储机器人第一股”极智嘉IPO首日市值超210亿.md
+    12058  这届985毕业生直播带货一把好手！50余款产品热销全网供不应求.md
+     2236  闭源主力选手拥抱开源？OpenAI 被曝最快下周推开源 AI 模型，o3 mini 级推理能力.md
+## AI/AI行业资讯/2025-07 (10 md)
+    11919  9B“小”模型干了票“大”的：性能超8倍参数模型，拿下23项SOTA智谱开源.md
+     2460  OpenAI 前 CTO的AI公司Thinking Machines Lab 获得 20 亿美元融资，估值达 120 亿美元.md
+     1729  X 平台将允许 AI 机器人撰写社区注释，由用户反馈决定相应内容是否公开展示.md
+    11713  不走寻常路的淘天技术节：AI狼人杀、Poster路演、博见社轮番上阵.md
+     2378  全栈国产化技术闭环初步贯通：银河麒麟操作系统与文心 4.5 系列模型开展深度技术合作.md
+     6101  刚刚，Meta宣布正式成立「超级智能实验室」！11人豪华团队首曝光.md
+     2330  微软被曝将“AI 使用量”纳入员工考核：不再是“可选项”，直接挂钩绩效.md
+     2104  英特尔 Day0 完成文心大模型 4.5 系列开源模型的端侧部署.md
+     5965  荣耀推出 AI Connect 平台：支持 MCP 和 A2A 协议，联合阿里、比亚迪、美的.md
+     1816  马斯克 xAI 公司补充 100 亿美元“弹药”，火力聚焦打造地表最强 AI.md
+## AI/AI行业资讯/2025-08 (10 md)
+     5427  ChatExcel获近千万天使轮融资，全链路AI DataAgent从数据获取到价值交易打造商业闭环平台.md
+      799  DeepSeek App 更新至 1.3.0 版本，新增对话生成分享图功能.md
+     4381  Kimi 鸿蒙版 App 体验升级，使用华为仓颉 markdown 解析引擎滑动帧率提升至 2.4 倍.md
+     1386  OpenAI CFO透露公司在考虑IPO 有望成科技领域最大规模IPO.md
+     6411  会头脑风暴的 AI — 国内首个并行思考模型 问小白o4 来啦！.md
+     2385  华人团队破解Token限制，扩散模型的潜力超越自回归三倍！.md
+     2546  昆仑万维发布Skywork Deep Research Agent v2.md
+     1988  智元机器人发布灵创平台：稚晖君宣布机器人二次开发“0 门槛”将至，大幅降低动作编排难度.md
+     1740  腾讯 CodeBuddy IDE 代码助手国内版公测，DeepSeek-V3.1 最新模型免费用.md
+     3706  钉钉联手通义推出Fun-ASR语音识别大模型，可听懂家居、畜牧等十大行业黑话.md
+## AI/AI行业资讯/2025-09 (1 md)
+    11369  2025 年 9 月 AI 资讯汇总.md
+## AI/AI行业资讯/2025-10 (1 md)
+    13404  2025 年 10 月 AI 资讯汇总.md
+## AI/AI行业资讯/2025-11 (1 md)
+    48734  2025 年 11 月 AI 资讯汇总.md
+## AI/AI项目教程 (6 md)
+     9111  AI + Cursor 开发一个亲戚计算器.md
+     7296  AI + Cursor 开发一个模拟面试系统.md
+     2406  AI + Cursor 开发一个肺活量测试器.md
+     2515  AI 海龟汤项目教程.md
+      701  README.md
+     8751  🔥 企业级项目：开发 AI 恋爱大师应用 + 拥有自主规划能力的超级智能体.md
+## AI/DeepSeek使用指南 (11 md)
+     8509  2分钟学会 DeepSeek API，竟然比官方更好用！.md
+     2682  DeepSeek 发布新模型 V3-0324，附使用教程.md
+     7798  DeepSeek 本地部署教程.md
+     1284  README.md
+     6248  【汇总】满血版 DeepSeek 第三方使用渠道.md
+     8119  几个技巧，教你去除文章的 AI 味！.md
+      869  如何在iPhone上用语音调用Deepseek.md
+     8917  完整攻略：如何用好DeepSeek，一文汇总！.md
+     2227  普通人能用DeepSeek做什么？20个实用建议.md
+     1376  最新清华大学DeepSeek使用手册第1-5版，官方完整版PDF免费下载.md
+     5453  🔥DeepSeek 小白快速上手指南.md
+## AI/DeepSeek使用指南/DeepSeek 提问技巧 (6 md)
+    10463  50个常用的DeepSeek模仿风格提示词，去AI味的大杀器.md
+     6601  DeepSeek 提示词基本法则.md
+     1828  DeepSeek不好用？那是你还不知道这些指令！.md
+     5079  吐血整理！DeepSeek神级指令，好用到爆！.md
+     7154  我发现了 DeepSeek 去 AI 味的捷径，太香了.md
+     3724  普通人也能轻松掌握的 20 个 DeepSeek 高频提示词（2025版）.md
+## AI/DeepSeek技术解析 (1 md)
+     1918  README.md
+## AI/DeepSeek技术解析/DeepSeek 技术分析 (7 md)
+     4011  DeepSeek vs. ChatGPT：谁才是真正的王者？.md
+     4771  DeepSeek 爆火逻辑、行业影响及对未来AI发展的启示.md
+    11710  DeepSeek-R1 技术全景解析：从原理到实践的“炼金术配方”.md
+    72250  DeepSeek技术解读：从V3到R1的MoE架构创新.md
+    58132  DeepSeek最强专业拆解：清交复教授超硬核解读.md
+     4908  DeepSeek的优势与不足.md
+    14925  一文详解 DeepSeek 技术架构.md
+## AI/DeepSeek技术解析/DeepSeek 模型训练 (4 md)
+     4642  DeepSeek-R1的四个训练阶段.md
+    16229  DeepSeek-R1的训练流程强化学习（RL）阶段采用了GRPO算法.md
+    25866  DeepSeek-V3 高效训练关键技术分析.md
+    10524  DeepSeek华丽文风从何而来？业内人士：训练数据、训练策略和迭代优化缺一不可.md
+## AI/DeepSeek资源汇总 (5 md)
+     5992  DeepSeek 学习资料.md
+      968  DeepSeek 官方链接.md
+     3804  DeepSeek 开源项目.md
+     7547  DeepSeek官方整理的模型应用和工具.md
+      307  README.md
+## AI/关于DeepSeek (4 md)
+     5987  DeepSeek 创始团队介绍.md
+    13410  DeepSeek 发展历程.md
+      361  README.md
+    13017  什么是 DeepSeek.md
+## AI/鱼皮的 AI 指南 (5 md)
+     1999  鱼皮的 AI 指南 - 0、开篇.md
+     8715  鱼皮的 AI 指南 - 1、AI 核心概念.md
+     5316  鱼皮的 AI 指南 - 2、AI 实用工具.md
+     5508  鱼皮的 AI 指南 - 3、AI 编程技巧.md
+    11885  鱼皮的 AI 指南 - 4、AI 编程技术.md
+## OpenClaw 保姆级教程 (19 md)
+     4580  00 OpenClaw 保姆级教程导读.md
+     7349  01 OpenClaw 是什么.md
+    15506  02 本地安装 OpenClaw.md
+     5061  03 OpenClaw 一键安装脚本.md
+     4834  04 云端部署 OpenClaw.md
+     7728  05 OpenClaw 一站式部署平台大全.md
+    12247  06 OpenClaw 接入 QQ 和飞书.md
+     9354  07 OpenClaw 初始化和基础使用.md
+     5936  08 OpenClaw 模型选择与切换.md
+     7448  09 OpenClaw 工具管理与多媒体能力.md
+    10830  10 OpenClaw Skills 技能系统.md
+     5078  11 OpenClaw 定时任务与自动化.md
+    13448  12 OpenClaw 多 Agent 协作.md
+     9062  13 OpenClaw 记忆管理与成本控制.md
+     6797  14 OpenClaw 安全指南.md
+     5948  15 OpenClaw 一键卸载脚本.md
+    27879  OpenClaw 实战 - 用 GLM-5 打造你的 AI 伴侣.md
+     9473  OpenClaw 接入微信保姆级教程.md
+     9476  番外 - OpenClaw 创始人的故事.md
+## Vibe Coding 零基础教程 (7 md)
+    22568  00 Vibe Coding 简介.md
+    17195  01 快速上手 Vibe Coding.md
+    23426  02 AI 编程学习路线.md
+    11694  60 Vibe Coding 资源大全.md
+    10562  65 鱼皮的 AI 编程实战视频课.md
+    28788  90 Vibe Coding 常见问题和解决.md
+     8491  README.md
+## Vibe Coding 零基础教程/10 编程工具 (11 md)
+     9719  00 AI 编程工具大全.md
+    24304  01 AI 模型选择指南.md
+    15933  02 AI 零代码平台.md
+    13651  03 AI 智能体平台.md
+    24456  04 AI 代码编辑器.md
+    30262  05 AI 命令行编程工具.md
+    11117  06 AI IDE 插件.md
+    21346  07 OpenClaw 保姆级安装教程.md
+    25985  08 AI 辅助工具集.md
+    17817  09 我的 AI 工具箱推荐.md
+    63793  10 优质 AI 编程扩展推荐.md
+## Vibe Coding 零基础教程/10 编程工具/Claude Code (6 md)
+    20408  Claude Code 和 Codex 对接国内模型教程.md
+    14393  Claude Code 封号机制和应对方案.md
+    22839  Claude Code 常用斜杠命令大全.md
+    14258  Claude Code 配置哲学：七种指令方式全解析.md
+    19218  Claude Code 验证循环实战教程.md
+    18589  用好 CLAUDE.md 让 AI 编程效率翻倍.md
+## Vibe Coding 零基础教程/10 编程工具/Codex (3 md)
+     8260  Codex Record & Replay：录制功能教程.md
+     6160  Codex 主题定制教程.md
+    47228  Codex：AI 桌面应用保姆级教程.md
+## Vibe Coding 零基础教程/10 编程工具/Cursor (2 md)
+     7549  Cursor Debug 模式详解.md
+    23309  Cursor 保姆级教程.md
+## Vibe Coding 零基础教程/10 编程工具/DeepSeek Harness (8 md)
+    12373  DeepSeek Harness Agent 预设详解.md
+    18969  DeepSeek Harness 三大进阶玩法.md
+    22953  DeepSeek Harness 保姆级入门教程.md
+    16551  DeepSeek Harness 服务器部署教程.md
+    18298  DeepSeek Harness 极简模式实测.md
+    10907  DeepSeek Harness 桌面端上手教程.md
+    23618  DeepSeek Harness 精选插件推荐.md
+    18476  DeepSeek Harness 精选插件推荐（第二期）.md
+## Vibe Coding 零基础教程/10 编程工具/工具实战 (23 md)
+    23998  Agent Skills：通用 AI 技能库.md
+    23854  Antigravity：Google 多智能体工作台保姆级教程.md
+    12396  DeepSeek 全家桶 API 实测教程.md
+    12386  Dify：零代码 AI 应用开发平台.md
+    29668  GLM-5 + OpenClaw：打造你的 AI 伴侣.md
+    16926  Gemini CLI 首测：免费开源很香，但坑点很多！.md
+    28836  GitHub Copilot 云端 AI 自动开发实战.md
+    17312  Matt Pocock Skills：真实工程技能库.md
+    16026  OpenClaw：部署你的 AI 数字员工.md
+    17668  OpenCode：开源免费的 AI 命令行工具实测.md
+     6873  OpenSpec：轻量规范开发框架.md
+    19851  Qoder：国产 AI 桌面应用保姆级教程.md
+    14642  REA：AI 逆向工程工具实测.md
+    11372  Remotion：用 AI 编程做动画视频.md
+     9181  Spec-kit：规范驱动开发框架.md
+     7813  Superpowers：核心技能库.md
+    18909  TRAE SOLO：AI 主导的全栈开发工具.md
+    34823  VSCode + GitHub Copilot：微软全家桶的 AI 编程实战.md
+    19385  WorkBuddy：国产 AI 办公与编程工作台保姆级教程.md
+    12995  ZCode：AI 办公工作台实测.md
+    10098  i-have-adhd：精简 AI 输出的技能.md
+     3379  在 IDEA 中使用 AI 编程.md
+    25310  盘点 32 个 AI 编程工具.md
+## Vibe Coding 零基础教程/15 模型动态 (31 md)
+     3571  00 模型动态导读.md
+    19384  Claude Fable 5 编程能力实测 - 对比 Opus 4.8 和 GPT-5.5.md
+    17652  Claude Fable 5.1 编程能力实测 - 3 个项目案例.md
+    12395  Claude Fable 5.2 前端能力实测 - 3 个项目案例.md
+    14871  Claude Opus 5 编程能力实测 - 7 个项目案例.md
+    22087  Claude Opus 5.5 双模型横评 - 对比 GPT-6 Sol 实测 5 个案例.md
+    14042  DeepSeek V4 Flash Vision 视觉能力实测 - 8 个场景.md
+    24605  DeepSeek V4 Pro 编程能力实测 - 7 个项目案例.md
+    17369  DeepSeek V4.1 Flash 1017 编程能力实测 - 4 个项目案例.md
+    10555  DeepSeek V4.1 Flash 1214 编程与电脑操作实测.md
+    17998  DeepSeek V4.1 Flash 编程能力实测 - 对比 V4 Pro 和 GLM-5.3-Flash.md
+    16065  GLM-5.3 三模型横评 - DeepSeek Harness 统一评测.md
+    21324  GLM-5.3-Flash 编程能力实测 - 3 个项目案例.md
+    12818  GLM-5.4 编程能力实测 - 6 个项目案例.md
+    17582  GPT Images 2.5 生图能力实测 - 10 个创意玩法.md
+    13987  GPT Images 2.6 动图能力实测 - 7 个创意玩法.md
+    18450  GPT-5.6 三模型横评 - 全栈项目实测.md
+    13668  GPT-6 Astra 发布解读 - 跑分、官方案例和争议.md
+    15232  GPT-6 Astra 编程能力实测 - 4 个项目案例.md
+    13424  GPT-6.2 编程能力实测 - 2 个项目案例.md
+    11661  GPT-6.3 Astra 发布解读 - 跑分、多模态实测与争议.md
+    12348  GPT-6.3 Astra 视频创作实测 - 10 个原创案例.md
+    10982  GPT-6.3 Astra 音视频与代码能力实测 - 5 类前沿玩法.md
+    14698  Gemini 3.8 Flash 编程能力实测 - 3 个项目案例.md
+    14941  Gemini 4 Argon 编程能力实测 - 3 个项目案例.md
+    12065  Gemini 4 Carbon 前端能力实测 - 3 个项目案例.md
+    22874  Jev 决策模型实测 - 从入门到实战.md
+    22576  Kimi K3 编程能力实测 - 7 个项目案例.md
+    11237  Nano Banana 3 生图能力实测 - 6 个原创场景案例.md
+    12791  Opus 4.8 四模型横评 - 全栈项目实测.md
+    28160  小米 MiMo 编程能力实测 - 4 个项目案例.md
+## Vibe Coding 零基础教程/20 项目实战 (10 md)
+     8831  00 Vibe Coding 项目实战导读.md
+    24035  01 Vibe Coding 项目开发流程.md
+    22044  02 Vibe Coding 个人工具开发.md
+    27616  03 Vibe Coding AI 应用开发.md
+    21696  04 Vibe Coding 全栈应用开发.md
+    23246  05 Vibe Coding 小程序开发.md
+    31748  06 项目部署上线教程.md
+    35652  10 Vibe Coding 项目灵感大全.md
+    18610  进阶 - 企业级 AI 编程实战项目.md
+    26374  进阶 - 企业项目开发流程.md
+## Vibe Coding 零基础教程/20 项目实战/AI 创意应用 (11 md)
+    12188  AI 创意应用 - AI 产品宣传视频制作器项目.md
+     8972  AI 创意应用 - AI 桌面换装视频技能项目.md
+     5926  AI 创意应用 - 互联网数字墓园项目.md
+    12158  AI 创意应用 - 大肥鱼清除计划浏览器插件项目.md
+     8600  AI 创意应用 - 程序员人格测试 CBTI 项目.md
+    18013  AI 创意应用 - 蒸馏自己成 Skill 项目.md
+     5881  AI 创意应用 - 高考分数预测器项目.md
+    23032  Claude Code - AI 提肛助手项目实战.md
+    23712  Cursor + Claude Opus 5 - 以撒的结合肉鸽游戏项目实战.md
+     5122  DeepSeek + 火山 - AI 海龟汤游戏项目实战.md
+     8612  GitHub Copilot - AI 塔罗牌占卜网站项目实战.md
+## Vibe Coding 零基础教程/20 项目实战/AI 实用工具 (10 md)
+    27882  Codex + GPT-5.5 - AI 搜索引擎项目实战.md
+    19705  Codex - AI 开源项目学习网站项目实战.md
+    11320  Cursor - AI 万能视频下载总结器项目实战.md
+     8984  Cursor - GitHub 文档翻译工具项目实战.md
+    16473  EdgeOne Makers - AI 副业点子验证器项目实战.md
+     9387  GitHub Copilot - AI 热点监控工具项目实战.md
+     6398  Kimi K2 - AI 文档阅读助手项目实战.md
+     9228  LangChain + LangGraph - AI 智能 PPT 生成器项目实战.md
+    10773  NestJS + MCP - AI 小红书爆文创作工具项目实战.md
+    12743  Vercel AI 网关 - AI 减压小能手项目实战.md
+## Vibe Coding 零基础教程/20 项目实战/AI 智能体和平台 (6 md)
+    34803  Claude Code + DeepSeek - API 中转站项目实战.md
+    55898  Cursor + LangChain4j - AI 编程助手项目实战.md
+    10388  LangChain + LangGraph - AI 修图智能体项目实战.md
+     8243  进阶 - Cursor + LangChain4j - AI 程序员技术练兵场项目实战.md
+     9384  进阶 - LangChain4j + 多智能体 - AI 零代码应用生成平台项目实战.md
+     9534  进阶 - Spring AI - AI 超级智能体项目实战.md
+## Vibe Coding 零基础教程/20 项目实战/AI 跨端应用 (5 md)
+    15782  Cursor + Claude Fable 5 - 装了吗桌面 APP 项目实战.md
+    20263  Cursor + Cordova - 表情包生成器 APP 项目实战.md
+    15441  GLM + Claude Code - AI 命令行编程工具项目实战.md
+    14973  GitHub Copilot - AI 闯关学习小程序项目实战.md
+    19486  TRAE - AI 学习英雄小程序实战.md
+## Vibe Coding 零基础教程/30 经验技巧 (17 md)
+     7355  00 Vibe Coding 经验技巧总览.md
+    16886  01 Vibe Coding 五大核心心法.md
+    24402  02 Vibe Coding 对话工程技巧.md
+    18852  03 Vibe Coding 上下文管理技巧.md
+    18449  04 Vibe Coding 幻觉和死循环处理.md
+    35039  05 Vibe Coding 效率提升技巧.md
+    24188  06 Vibe Coding 代码质量保障.md
+    19693  07 Vibe Coding 代码重构技巧.md
+    23146  08 Vibe Coding 性能优化技巧.md
+    15357  09 Vibe Coding 安全防护技巧.md
+    21736  10 Vibe Coding 成本控制技巧.md
+    20308  11 Vibe Coding 团队协作技巧.md
+    26465  12 Vibe Coding 网站美化技巧.md
+    21335  Harness Engineering 保姆级教程.md
+    32764  Loop Engineering 保姆级教程.md
+    14886  土豆姐提示词方法论详解.md
+     7720  用 grill-me 让 AI 拷问你的需求.md
+## Vibe Coding 零基础教程/30 经验技巧/大厂 AI 编程经验 (3 md)
+    14706  Anthropic 官方 - 人机协作团队方法.md
+    16649  Anthropic 官方 - 大规模代码迁移方法.md
+    13806  Anthropic 官方 - 提示词精简方法.md
+## Vibe Coding 零基础教程/40 编程学习 (16 md)
+     4463  01 编程学习路线.md
+     3458  02 编程知识百科.md
+    10800  03 编程资源大全.md
+    16424  04 AI 编程技术.md
+    14844  05 AI 绘图指南.md
+    11198  06 AI 应用开发面试题.md
+    20294  07 程序员简历模板.md
+    10114  08 程序员面试刷题.md
+    14285  09 程序员工作技巧.md
+    11477  10 程序员成长大法.md
+     6526  11 编程工具大全.md
+    17839  AI 时代新岗位 FDE 前线部署工程师.md
+     7411  AI 时代程序员必须做的 20 件事.md
+    17244  AI 编程技术栈速查.md
+     8692  MCP 服务开发.md
+     7304  团队研发规范.md
+## Vibe Coding 零基础教程/50 产品变现 (24 md)
+     6932  00 产品变现导读.md
+    10062  01 为什么要做产品变现？.md
+    10557  02 需求分析和产品规划.md
+    18212  03 文档沉淀和知识管理.md
+    19316  04 技术选型实战指南.md
+    15631  05 系统架构设计实践.md
+    17556  06 项目研发流程选择.md
+    10925  07 产品盈利模式设计.md
+    14377  08 产品付费策略设计.md
+    13167  09 SEO 搜索引擎优化实战.md
+    16440  10 GEO 生成式引擎优化实战.md
+    10332  云服务安全防护实践.md
+    18602  出海产品实战案例 - VibeFather AI 网站模板库.md
+     9275  出海产品实战案例 - memecub AI 表情包搜索引擎.md
+    40931  我的 AI 内容创作工作流.md
+     7274  我的 GitHub 涨星涨粉技巧.md
+    15546  我的个人站长实战经验.md
+    38147  我的产品出海实战工作流.md
+    18877  我的自媒体涨粉运营之路.md
+    13387  我的自媒体起号经验.md
+     9445  系统监控告警实践.md
+     7467  网站数据保护实践.md
+     7655  网站数据分析实战.md
+     9523  鱼皮的 AI 工作流分享.md
+## Vibe Coding 零基础教程/70 AI 编程概念大全 (7 md)
+    88073  00 Vibe Coding 概念大全.md
+    46830  AI Agent 进化史详解.md
+    16314  AI 动态工作流详解.md
+    15856  AI 大模型原理入门.md
+    26146  Personal Agent 详解.md
+    21488  Super-agent 详解.md
+    20909  主流 AI 应用开发模式.md

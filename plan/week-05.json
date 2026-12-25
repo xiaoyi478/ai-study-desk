@@ -1,0 +1,152 @@
+{
+  "week": 5,
+  "phase": "第二阶段 · 懂原理、能开发 AI 应用",
+  "title": "编程基础：从「会聊」到「看得懂」",
+  "theme": "HTML/CSS/JS · Git · 命令行 · Python · API",
+  "summary": "补上真正需要的编程基础：能看懂并修改 AI 生成的 HTML/CSS/JS，会用 Git、命令行和 Python，理解 API 与 JSON，最终用 Python 调用一次大模型 API。",
+  "days": [
+    {
+      "day": 29,
+      "title": "技术地图：AI 时代为什么还要学编程",
+      "focus": "建立前端、后端、数据库、API、AI 的全局认知。",
+      "read": [
+        { "path": "Vibe Coding 零基础教程/40 编程学习/01 编程学习路线.md", "focus": "了解编程学习的主要方向" },
+        { "path": "Vibe Coding 零基础教程/40 编程学习/02 编程知识百科.md", "focus": "重点看常见技术名词的解释" },
+        { "path": "Vibe Coding 零基础教程/40 编程学习/AI 时代程序员必须做的 20 件事.md", "focus": "选读 3-5 条，找找感觉" }
+      ],
+      "practice": "画一张自己的技术地图：前端、后端、数据库、API、AI 应用各是什么、在作品里负责什么；每个写一句人话解释。",
+      "output": "技术地图（可画在笔记里）",
+      "quiz": {
+        "q": "AI 时代，零基础学编程最重要的目的更接近？",
+        "options": [
+          "背下所有语法",
+          "能更清楚地表达需求、审查和验证 AI 的代码",
+          "完全不用 AI",
+          "成为编译器专家"
+        ],
+        "answer": 1,
+        "explain": "有了基础，你能更准确地描述需求、看懂 AI 改了什么、判断方案是否合理。学编程不是为了和 AI 比写代码，而是更好地指挥和验收。"
+      },
+      "feynman": "既然 AI 能写代码，为什么你还要学编程基础？"
+    },
+    {
+      "day": 30,
+      "title": "HTML + CSS：手写你的第一个页面",
+      "focus": "理解网页的结构与样式，能手写一个简单的名片页。",
+      "read": [
+        { "path": "@kb/07-编程基础与技术栈.md", "focus": "重点读 HTML 与 CSS 部分" },
+        { "path": "Vibe Coding 零基础教程/40 编程学习/11 编程工具大全.md", "focus": "了解代码编辑器和浏览器开发者工具" }
+      ],
+      "practice": "手写一个 名片.html：包含标题、段落、图片（可用本地图片）、列表、链接；用 CSS 做颜色、字号、居中、圆角。写完在浏览器打开。",
+      "output": "本地可打开的名片.html",
+      "quiz": {
+        "q": "HTML 和 CSS 的分工是？",
+        "options": [
+          "HTML 管样式，CSS 管结构",
+          "HTML 管结构和内容，CSS 管样式",
+          "两者是同一个东西",
+          "HTML 负责数据库"
+        ],
+        "answer": 1,
+        "explain": "HTML 负责页面结构和内容（标题、段落、链接等），CSS 负责外观样式（颜色、字体、布局等）。"
+      },
+      "feynman": "浏览器打开一个网页，大致经历了什么过程？（用你自己的话，不要求专业术语）"
+    },
+    {
+      "day": 31,
+      "title": "JavaScript：让页面动起来",
+      "focus": "理解变量、函数、事件和 DOM 操作。",
+      "read": [
+        { "path": "@kb/07-编程基础与技术栈.md", "focus": "重点读 JavaScript 与 DOM 部分" }
+      ],
+      "practice": "给名片页加一个按钮：点击后在浅色 / 暗色主题之间切换；在浏览器控制台检查有无报错。",
+      "output": "可交互的名片页",
+      "quiz": {
+        "q": "让按钮响应点击，使用的核心机制是？",
+        "options": ["事件监听", "数据库查询", "编译", "版本回退"],
+        "answer": 0,
+        "explain": "JavaScript 通过事件监听（如 addEventListener）绑定点击事件，在事件触发时执行修改 DOM 或样式的函数。"
+      },
+      "feynman": "用「开关灯」比喻解释 DOM 操作。"
+    },
+    {
+      "day": 32,
+      "title": "Git 与 GitHub：AI 时代的后悔药",
+      "focus": "掌握 add / commit / push / diff / 回退，把作品放到 GitHub。",
+      "read": [
+        { "path": "@kb/07-编程基础与技术栈.md", "focus": "重点读 Git 与命令行部分" },
+        { "path": "Vibe Coding 零基础教程/40 编程学习/11 编程工具大全.md", "focus": "浏览 Git 与开发工具相关条目" }
+      ],
+      "practice": "安装并配置 Git；初始化一个仓库，完成 git add、git commit、git push 到 GitHub；再故意改一行，用 git diff 查看、用恢复命令还原。",
+      "output": "GitHub 上的第一个仓库 + 一次成功回退记录",
+      "quiz": {
+        "q": "查看工作区改动的命令是？",
+        "options": ["git push", "git diff", "git clone", "git init"],
+        "answer": 1,
+        "explain": "git diff 用来查看工作区与暂存区/版本之间的差异，非常适合审查 AI 改了什么。"
+      },
+      "feynman": "为什么说 Git 是 AI 编程的「后悔药」？"
+    },
+    {
+      "day": 33,
+      "title": "命令行与 Python 入门",
+      "focus": "会打开终端、运行脚本，掌握变量、条件、循环、函数。",
+      "read": [
+        { "path": "@kb/07-编程基础与技术栈.md", "focus": "重点读命令行与 Python 部分" },
+        { "path": "AI/DeepSeek使用指南/2分钟学会 DeepSeek API，竟然比官方更好用！.md", "focus": "先读开头，了解 API 是什么，明天动手" }
+      ],
+      "practice": "写 hello.py：变量、条件、循环、函数各练 1 次；再写一个「输入学习天数，输出累计学习小时数」的小脚本。",
+      "output": "3 个可运行的 Python 小脚本",
+      "quiz": {
+        "q": "Python 函数的作用主要是？",
+        "options": ["让文件变大", "封装可复用的逻辑", "替代网络", "存储数据库"],
+        "answer": 1,
+        "explain": "函数把一段逻辑封装起来，可以重复调用、接收参数并返回结果，让代码更清晰、更易维护。"
+      },
+      "feynman": "命令行、脚本和网页程序各自适合做什么？"
+    },
+    {
+      "day": 34,
+      "title": "API、JSON 与第一次调用大模型",
+      "focus": "看懂 API 请求与响应，用 Python 调用一次大模型 API。",
+      "read": [
+        { "path": "Vibe Coding 零基础教程/70 AI 编程概念大全/主流 AI 应用开发模式.md", "focus": "重点看 HTTP API 直接调用、官方 SDK 调用" },
+        { "path": "Vibe Coding 零基础教程/40 编程学习/AI 编程技术栈速查.md", "focus": "浏览技术栈名词，建立索引" },
+        { "path": "AI/DeepSeek使用指南/2分钟学会 DeepSeek API，竟然比官方更好用！.md", "focus": "跟着教程动手" }
+      ],
+      "practice": "用 Python 调用一次大模型 API（可申请 DeepSeek 等 API Key），输入一个问题并打印回答；理解请求、响应、JSON、API Key 的位置（放环境变量）。",
+      "output": "一次成功的 API 调用脚本（Key 放在环境变量中）",
+      "quiz": {
+        "q": "JSON 是什么？",
+        "options": ["一种操作系统", "一种轻量的数据交换格式", "一种编程语言", "一种数据库"],
+        "answer": 1,
+        "explain": "JSON 是一种用键值对和数组组织数据的文本格式，前后端、API 之间常用它来交换数据。"
+      },
+      "feynman": "你的网页如何通过后端 API 拿到 AI 的回答？画一个 4 步流程。"
+    },
+    {
+      "day": 35,
+      "title": "算法初体验 + 第 5 周复盘",
+      "focus": "理解算法与数据结构是解决问题的思路，刷 2 道简单题。",
+      "read": [
+        { "path": "Vibe Coding 零基础教程/40 编程学习/08 程序员面试刷题.md", "focus": "了解刷题的方法和常见数据结构" },
+        { "path": "Vibe Coding 零基础教程/40 编程学习/11 编程工具大全.md", "focus": "浏览即可" }
+      ],
+      "practice": "用 AI 辅助刷 2 道简单题（数组 / 字符串）：先自己思考 10 分钟，再让 AI 给提示而不是直接给答案；最后写一句「这题考什么」。",
+      "output": "2 道题解 + 周复盘",
+      "quiz": {
+        "q": "刷题时更有效的学习方式是？",
+        "options": [
+          "直接看答案并抄下来",
+          "先独立思考，卡住后看提示，最后总结模式",
+          "一天刷 100 道只看不做",
+          "只背代码"
+        ],
+        "answer": 1,
+        "explain": "刷题的价值在思考过程：先尝试，再看提示或题解，最后总结同类问题的模式，才能迁移到新问题。"
+      },
+      "feynman": "为什么 AI 能写代码，你仍然要能读懂代码？用今天的经验回答。",
+      "review": "周复盘：用 5 行以内的代码或图示，总结「网页如何拿到 AI 的回答」。"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "created_at": "2026-12-25T10:58:38",
+  "days": {
+    "1": {
+      "tasks": {
+        "read": true,
+        "practice": true,
+        "review": true
+      },
+      "quiz": {
+        "choice": 2,
+        "correct": true
+      },
+      "note": "",
+      "feynman": "意图驱动就是我先说清楚要做什么，AI 负责实现，我再验证和纠正。我负责方向和验收，AI 负责写代码。",
+      "minutes": null,
+      "completed_at": "2026-12-25",
+      "updated_at": "2026-12-25T11:02:22"
+    }
+  }
+}

@@ -1,0 +1,4122 @@
+{
+	"default": null,
+	"files": [
+		{
+			"type": "directory",
+			"name": ".github",
+			"files": [
+				{
+					"type": "directory",
+					"name": "workflows",
+					"files": [
+						{
+							"type": "file",
+							"name": "deploy.yml",
+							"hash": "7/hEy3LiftRV7iDW7s8IyHpkej7WQOvD/LFSq6Mdcs4=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 1991
+						},
+						{
+							"type": "file",
+							"name": "sync-vibe-coding-course.yml",
+							"hash": "JFHtiwtFWhAOB2jCZ1Mzse6yQdAkD9BizMZ7n85ZBTM=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 2719
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "directory",
+			"name": ".vuepress",
+			"files": [
+				{
+					"type": "directory",
+					"name": "public",
+					"files": [
+						{
+							"type": "directory",
+							"name": "icon",
+							"files": [
+								{
+									"type": "file",
+									"name": "ai.svg",
+									"hash": "XI/69siMEq2q05B9/Nx0RI7wM+TEwoHsQcN2bDppbzg=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 2620
+								},
+								{
+									"type": "file",
+									"name": "copyright.svg",
+									"hash": "6WHkr7xoka97kBlPASpT3nZiy9fVqW/ywUsRKvDBliA=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 940
+								},
+								{
+									"type": "file",
+									"name": "dianzan.png",
+									"hash": "vcdTkS6yZTMNzTjG2Dncn2n38dWa5Fy6xd0f7OQzobo=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 944
+								},
+								{
+									"type": "file",
+									"name": "message.svg",
+									"hash": "nR5Kv1+EJdBM/TmaUGfZXf+neFmpVSA7Zz8FNR9CQ0c=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 1475
+								},
+								{
+									"type": "file",
+									"name": "mobile.png",
+									"hash": "zr24RNTXTES4qApoIOJ4g/ItOSr/hvzjUkWGmcBrvhU=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 388
+								},
+								{
+									"type": "file",
+									"name": "resume.svg",
+									"hash": "wSiaB/6jzeWBMvGRWnhabW5uHyNrSuZW1wY/k7umUAY=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 1297
+								},
+								{
+									"type": "file",
+									"name": "sketch.svg",
+									"hash": "s2IM8eKdNq612VnR1OAa21ZK/9RImPhQpSuJpWuFcTE=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 900
+								},
+								{
+									"type": "file",
+									"name": "user.svg",
+									"hash": "PZXw8vaYcAyTgVQScADiBJjEhjBK+A4fqkjcK7dynfU=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 1092
+								},
+								{
+									"type": "file",
+									"name": "weixin.png",
+									"hash": "EbtEVjgIbToa+mP1Fx1B01ooij+JuuaglujMm1c7WxE=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 721
+								},
+								{
+									"type": "file",
+									"name": "xiazai.png",
+									"hash": "lZpOlHO9G/8TsVnpJqF43FuLxfWewIQadwmh4xWHd40=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 739
+								},
+								{
+									"type": "file",
+									"name": "xingqiu.png",
+									"hash": "wJGCHIWWgYKFTpDn4hvWi82XI24uHkDv6cPffbEmUDQ=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 1407
+								}
+							]
+						},
+						{
+							"type": "file",
+							"name": "baidu_verify_codeva-hlChwhGcel.html",
+							"hash": "WKGdiMhHFUXuvMNPaAonHPu+DfXTYI+CecXszb8VtuU=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 32
+						},
+						{
+							"type": "file",
+							"name": "BingSiteAuth.xml",
+							"hash": "IzgBQmqk36z/IRkS3bd830e/Ad/cRPcEfUzJTVFVcu4=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 85
+						},
+						{
+							"type": "file",
+							"name": "favicon.ico",
+							"hash": "PykQWqzsPUyZmfj39mpJYyUYv+RHdQQfgeF/tP8I1KU=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 1903
+						},
+						{
+							"type": "file",
+							"name": "logo.png",
+							"hash": "Ou55yxgFMpypivyEJ1/lUAiUPP1DQfzOQ0tRtCtSk5M=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 3454
+						},
+						{
+							"type": "file",
+							"name": "qrcode-codefather.png",
+							"hash": "ev+Pbh6qmGaG6xrehvk+jnPlEWlwI5BVzInGaf2eW0Y=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 2339
+						},
+						{
+							"type": "file",
+							"name": "qrcode-codenav.png",
+							"hash": "XZuJe0BQC6Uj4gMtjOq3RgoABYeGpBVBZo4DkNPEvHY=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 5714
+						},
+						{
+							"type": "file",
+							"name": "qrcode-codenavhelper.png",
+							"hash": "yYlMgP0LA7ACib0G5y+oTG8msU332+zJC8yxty2LO5c=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 142276
+						},
+						{
+							"type": "file",
+							"name": "qrcode-mpcoder_yupi.jpg",
+							"hash": "IO0DIWESNg0o88Zy0ATHeqTr0opsno1iyH+aXtfvTg4=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 28504
+						},
+						{
+							"type": "file",
+							"name": "qrcode-thumb.jpg",
+							"hash": "pXN75jNIPeo7h8faKEw943y0lsRs5ubtzWx5eeUrLJM=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 33234
+						}
+					]
+				},
+				{
+					"type": "directory",
+					"name": "scripts",
+					"files": [
+						{
+							"type": "file",
+							"name": "formatMdContent.js",
+							"hash": "KHIqtP72ExOhS3cHdslxO/2dcuH9/QR5vWBqBz8E6tU=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 2411
+						},
+						{
+							"type": "file",
+							"name": "generateSidebar.js",
+							"hash": "AfQ4656zPl+ivM1r23fdbE0XZql2KS7Y7dgoJIL547U=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 4321
+						},
+						{
+							"type": "file",
+							"name": "genReadme.js",
+							"hash": "kpnEYGZV4VxBGurBkkBHPHgUqo03U0frGtqRH4CW4A0=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 4264
+						},
+						{
+							"type": "file",
+							"name": "getMdNumber.js",
+							"hash": "9wYMyrmq2YJaCL25K9IDTDFjaW8q7HGwtpMgcLyrI1A=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 1075
+						},
+						{
+							"type": "file",
+							"name": "send-email.js",
+							"hash": "7v9LiHDQSDDqJxPJKZj5Ko5hw6m9tweuPht6URNnptQ=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 2295
+						}
+					]
+				},
+				{
+					"type": "directory",
+					"name": "sidebars",
+					"files": [
+						{
+							"type": "file",
+							"name": "ai.ts",
+							"hash": "NkAMQFFSasx0S+KHgyCuAm9aB55WYZdi9TJ+xsQ/jzY=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 21539
+						}
+					]
+				},
+				{
+					"type": "directory",
+					"name": "theme",
+					"files": [
+						{
+							"type": "directory",
+							"name": "components",
+							"files": [
+								{
+									"type": "file",
+									"name": "AlgoliaSearchBox.vue",
+									"hash": "a4XS3BgdkPdS1ewlKa7qi/TEKOHdJXua4tjMzP2w+B4=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 4643
+								},
+								{
+									"type": "file",
+									"name": "DropdownLink.vue",
+									"hash": "WTIU4ZUPq5EjG86epI672fg4rKn7uZtN9p+NNlH59p0=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 5643
+								},
+								{
+									"type": "file",
+									"name": "DropdownTransition.vue",
+									"hash": "VBzY1fkko0Lbl0cJA+UUU2P4xSsbRErIaJ2HwhBA3rM=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 561
+								},
+								{
+									"type": "file",
+									"name": "ExtraSidebar.vue",
+									"hash": "iLUSlmr8xZSxcMTAFed6/xunV5QGLPb4GWV7lVVXajk=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 8690
+								},
+								{
+									"type": "file",
+									"name": "Footer.vue",
+									"hash": "eRwzE6Cp/g7NVI8aHF+5uvLzjFtxll0O6u6309r8i94=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 1691
+								},
+								{
+									"type": "file",
+									"name": "Navbar.vue",
+									"hash": "8Ey5D/EtaRS3C6ECemVaA83+LKW36t3IBkIicLysErw=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 3488
+								},
+								{
+									"type": "file",
+									"name": "NavLinks.vue",
+									"hash": "kruh3wVPWHphHJnDdL+I+9sAT9HNllO4eB6Nh1sbdxI=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 3804
+								},
+								{
+									"type": "file",
+									"name": "Page.vue",
+									"hash": "ebW7YIubIDlE8tWm+Rvi7Z9xhps/TSRvvq/w8yHkS9Q=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 3547
+								},
+								{
+									"type": "file",
+									"name": "PageSidebarToc.vue",
+									"hash": "XfmCNcg8PtKEkGmjlEHzuuCxOp8hfRIK7ZmzRgcWeog=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 1838
+								},
+								{
+									"type": "file",
+									"name": "PageSidebarTocLink.vue",
+									"hash": "Oxyn/tCfnr0yUHhGISCDqb1CBn69glkV6lhIuWDK7EQ=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 3609
+								}
+							]
+						},
+						{
+							"type": "directory",
+							"name": "layouts",
+							"files": [
+								{
+									"type": "file",
+									"name": "Layout.vue",
+									"hash": "xE119Eb3VWCM3xHAfAuIwhxv1lppKLR16eauTqGJ7aQ=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 4159
+								}
+							]
+						},
+						{
+							"type": "directory",
+							"name": "styles",
+							"files": [
+								{
+									"type": "file",
+									"name": "wrapper.styl",
+									"hash": "GTl1dwSM0ikT5SmNMQ+E+a6Ka8mIX0Ss10bdHuZwi2Y=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 180
+								}
+							]
+						},
+						{
+							"type": "directory",
+							"name": "util",
+							"files": [
+								{
+									"type": "file",
+									"name": "index.js",
+									"hash": "TWAiLcDXdIgM7ffPEgy92jl236q6WNFAeqPScS28eDs=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 5833
+								}
+							]
+						},
+						{
+							"type": "file",
+							"name": "index.js",
+							"hash": "t8MW0W0F7NoEUYh7Y+x5RReU9hs+3MSJc5t7qU5o060=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 87
+						}
+					]
+				},
+				{
+					"type": "file",
+					"name": "config.bundled_1748596791389.mjs",
+					"hash": "7uGJscHk0mSINmTeHPR5TJ7izo0UodVi+1XQXRJ7xns=",
+					"time": "1985-10-26T08:15:00.000Z",
+					"size": 91655
+				},
+				{
+					"type": "file",
+					"name": "config.bundled_1768295118604.mjs",
+					"hash": "XDNtiob1kFxfKqOF1Eab0uPF2OzrNKOhe55MARGeKuc=",
+					"time": "1985-10-26T08:15:00.000Z",
+					"size": 112764
+				},
+				{
+					"type": "file",
+					"name": "config.bundled_1768295118612.mjs",
+					"hash": "47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=",
+					"time": "1985-10-26T08:15:00.000Z",
+					"size": 0
+				},
+				{
+					"type": "file",
+					"name": "config.ts",
+					"hash": "FuV6QuQIyF1RGto2H/xmF9cAZu7GfAgIhN16GIIoKrA=",
+					"time": "1985-10-26T08:15:00.000Z",
+					"size": 4452
+				},
+				{
+					"type": "file",
+					"name": "extraSideBar.ts",
+					"hash": "WAxDzJdX6gXpOTsryhE97EOLmCi+WAoy+AiO6XWmYHI=",
+					"time": "1985-10-26T08:15:00.000Z",
+					"size": 1566
+				},
+				{
+					"type": "file",
+					"name": "footer.ts",
+					"hash": "B4tTHZJbmi3JgvGR2QKrfSt5HMMGksdUr9VnoFfAln8=",
+					"time": "1985-10-26T08:15:00.000Z",
+					"size": 665
+				},
+				{
+					"type": "file",
+					"name": "navbar.ts",
+					"hash": "lLEPR/iSCE2dGiHyAA0DbneNuRMTT2MCfi0kQf1YOoc=",
+					"time": "1985-10-26T08:15:00.000Z",
+					"size": 1714
+				},
+				{
+					"type": "file",
+					"name": "sidebar.ts",
+					"hash": "py9vIh1ZFrvD57pquvTVHrWJmNgI1PO5HzlqrH0Gis0=",
+					"time": "1985-10-26T08:15:00.000Z",
+					"size": 259
+				}
+			]
+		},
+		{
+			"type": "directory",
+			"name": "AI",
+			"files": [
+				{
+					"type": "directory",
+					"name": "DeepSeek资源汇总",
+					"files": [
+						{
+							"type": "file",
+							"name": "DeepSeek 学习资料.md",
+							"hash": "XA/PUwNA8g+4b78bSiaz9Xs9BIaD3to4+p8va63IWvo=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 5992
+						},
+						{
+							"type": "file",
+							"name": "DeepSeek 官方链接.md",
+							"hash": "w31NNYCdnjq+LGm0ttf1NqDX/Uc6SwzeDGPC8wOYRLY=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 968
+						},
+						{
+							"type": "file",
+							"name": "DeepSeek 开源项目.md",
+							"hash": "LsLYoSD224xXUXWMJmzOsW28morzrs6BRmMGwqpxKqU=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 3804
+						},
+						{
+							"type": "file",
+							"name": "DeepSeek官方整理的模型应用和工具.md",
+							"hash": "QQtwtfEvIkLEkI5mggbXkkXcIZ8oZk4cjPMPM8NIY08=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 7547
+						},
+						{
+							"type": "file",
+							"name": "README.md",
+							"hash": "HDynRS7cVdopHfoL6mNbnQwjHj6U3Xcu+NNFtf4z98M=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 307
+						}
+					]
+				},
+				{
+					"type": "directory",
+					"name": "DeepSeek技术解析",
+					"files": [
+						{
+							"type": "directory",
+							"name": "DeepSeek 模型训练",
+							"files": [
+								{
+									"type": "file",
+									"name": "DeepSeek-R1的四个训练阶段.md",
+									"hash": "N58N3encBUzjd3CumRNSU5SBAJp+TBTwm/RfrMFYI7w=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 4642
+								},
+								{
+									"type": "file",
+									"name": "DeepSeek-R1的训练流程强化学习（RL）阶段采用了GRPO算法.md",
+									"hash": "mhuTe60LQdQ55BmGtQ8f6brpNwi1fyztT92GyW3xf1E=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 16229
+								},
+								{
+									"type": "file",
+									"name": "DeepSeek-V3 高效训练关键技术分析.md",
+									"hash": "1waG+OR90mN/cG06O3tQfSdM1VbgE1LnnZhAK4repN0=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 25866
+								},
+								{
+									"type": "file",
+									"name": "DeepSeek华丽文风从何而来？业内人士：训练数据、训练策略和迭代优化缺一不可.md",
+									"hash": "t4WoUx2JWB9ACCOtaHV8ECRPZ/GtNUcjMttitcWh6A0=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 10524
+								}
+							]
+						},
+						{
+							"type": "directory",
+							"name": "DeepSeek 技术分析",
+							"files": [
+								{
+									"type": "file",
+									"name": "DeepSeek vs. ChatGPT：谁才是真正的王者？.md",
+									"hash": "paSkd7etZcwTzdHpKPBB0i3/oKB9bZnl0Q+lfbieZ/Y=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 3939
+								},
+								{
+									"type": "file",
+									"name": "DeepSeek 爆火逻辑、行业影响及对未来AI发展的启示.md",
+									"hash": "cEdyDfVk5ASxF7NDlIhAGo1T2teYCW5c1t6eJZ3ZmrE=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 4749
+								},
+								{
+									"type": "file",
+									"name": "DeepSeek-R1 技术全景解析：从原理到实践的“炼金术配方”.md",
+									"hash": "z59kiubJW1T9YW3QaeaR28J1fKUpTZSIuLzLIHUjyPs=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 11704
+								},
+								{
+									"type": "file",
+									"name": "DeepSeek技术解读：从V3到R1的MoE架构创新.md",
+									"hash": "s04/ZOk+8nFmxZdJuJ49oO2yEk5pIMq/RlWmIKSHzD4=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 72250
+								},
+								{
+									"type": "file",
+									"name": "DeepSeek最强专业拆解：清交复教授超硬核解读.md",
+									"hash": "pIro4LWw4hPXtD9tkcpb4FjpEJXDw+xVFDrRMNVL3L8=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 58132
+								},
+								{
+									"type": "file",
+									"name": "DeepSeek的优势与不足.md",
+									"hash": "iTT2/Abc43hJncxhw+0xoSSONn4zHSrVkOjWJVyb6gk=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 4908
+								},
+								{
+									"type": "file",
+									"name": "一文详解 DeepSeek 技术架构.md",
+									"hash": "5v3gDqmgo3mTvDktuj5M7P9i+VN/bwE3HDpsqyYmWoo=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 14933
+								}
+							]
+						},
+						{
+							"type": "file",
+							"name": "README.md",
+							"hash": "efv8MybGg7kYYoUBjfygOjfwHlGpAOaVRPsSxPeag3M=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 1918
+						}
+					]
+				},
+				{
+					"type": "directory",
+					"name": "DeepSeek使用指南",
+					"files": [
+						{
+							"type": "directory",
+							"name": "DeepSeek 提问技巧",
+							"files": [
+								{
+									"type": "file",
+									"name": "50个常用的DeepSeek模仿风格提示词，去AI味的大杀器.md",
+									"hash": "b7JLnlWY0nVztH+Rr4yfzoVIY/0R6m60m6YIAoZCnR8=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 10463
+								},
+								{
+									"type": "file",
+									"name": "DeepSeek 提示词基本法则.md",
+									"hash": "VRl/dvUsogf+sB6PLW8S4aNP1jnLuOX39trwjU3cnZA=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 6601
+								},
+								{
+									"type": "file",
+									"name": "DeepSeek不好用？那是你还不知道这些指令！.md",
+									"hash": "p9RIIfVTiwt6VVhxYfijFH41EvmHfwIFsi1QAQiAAUE=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 1828
+								},
+								{
+									"type": "file",
+									"name": "吐血整理！DeepSeek神级指令，好用到爆！.md",
+									"hash": "wTzonhe72y/B69mFyo9PQywx+DkBe87Qs63lDyy+AOM=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 5079
+								},
+								{
+									"type": "file",
+									"name": "我发现了 DeepSeek 去 AI 味的捷径，太香了.md",
+									"hash": "jhYiZBj/8LNYm35Bi1czNnq6annCXxwbsZ8OG/U8zK4=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 7154
+								},
+								{
+									"type": "file",
+									"name": "普通人也能轻松掌握的 20 个 DeepSeek 高频提示词（2025版）.md",
+									"hash": "qHWQh/NmZFoMc7yUy5BnbQ22SvrdsoWLK3iT1xuEaPU=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 3724
+								}
+							]
+						},
+						{
+							"type": "file",
+							"name": "2分钟学会 DeepSeek API，竟然比官方更好用！.md",
+							"hash": "uY+Vt2uWyWcci9Iwxubt6BA5IV2UB2EO/kfR/GrdR50=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 8509
+						},
+						{
+							"type": "file",
+							"name": "DeepSeek 发布新模型 V3-0324，附使用教程.md",
+							"hash": "c56vohWuxGBhFqo3l+oyYZZtNa1wBoDlKiaBIHQ/1Y8=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 2682
+						},
+						{
+							"type": "file",
+							"name": "DeepSeek 本地部署教程.md",
+							"hash": "3RYP1Po+rpGXZdEBqHYxtZ7fY7dbYKjWQ7eI/lpjlyQ=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 7798
+						},
+						{
+							"type": "file",
+							"name": "README.md",
+							"hash": "m1kUvG+faDufK6pK8sXMleyCTVVLWqi4hnpsfmMYsNU=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 1284
+						},
+						{
+							"type": "file",
+							"name": "【汇总】满血版 DeepSeek 第三方使用渠道.md",
+							"hash": "SPFujJpE5UmX/JWDsRWOr/hYmSTgnBRaEVQdVoXT18Y=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 6272
+						},
+						{
+							"type": "file",
+							"name": "几个技巧，教你去除文章的 AI 味！.md",
+							"hash": "YasgOVQyo3RhQZCl6HjUxIaQbj9T3HV5P7Efh/UqFXo=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 8119
+						},
+						{
+							"type": "file",
+							"name": "如何在iPhone上用语音调用Deepseek.md",
+							"hash": "JGuK8z9fSIq7/eJns1LCi3qyOmtf9N4RdjzlssireuY=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 869
+						},
+						{
+							"type": "file",
+							"name": "完整攻略：如何用好DeepSeek，一文汇总！.md",
+							"hash": "WKzO34upIMuDLG2XDciFuiJtLhVDVB+zxQPW/SzQEnw=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 8917
+						},
+						{
+							"type": "file",
+							"name": "普通人能用DeepSeek做什么？20个实用建议.md",
+							"hash": "lIhHM5IaVhkkrS9Hw3/GzGLxk+ojKktOJsiaSP/VJP8=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 2227
+						},
+						{
+							"type": "file",
+							"name": "最新清华大学DeepSeek使用手册第1-5版，官方完整版PDF免费下载.md",
+							"hash": "s/GtoysZ3ACHEAhFf1WYSUPbWTzZluLzlHk0CHtvPO0=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 1376
+						},
+						{
+							"type": "file",
+							"name": "🔥DeepSeek 小白快速上手指南.md",
+							"hash": "qQBkt4XoQrwiFr6Cx3kftVd+tbVmNwkbkYfX+pWIg1Y=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 5453
+						}
+					]
+				},
+				{
+					"type": "directory",
+					"name": "AI项目教程",
+					"files": [
+						{
+							"type": "file",
+							"name": "AI + Cursor 开发一个亲戚计算器.md",
+							"hash": "iqLVAkPKBMshoAeQZWz/knG5fLYW5JNICNJDx1Jk2YI=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 9111
+						},
+						{
+							"type": "file",
+							"name": "AI + Cursor 开发一个模拟面试系统.md",
+							"hash": "/BLod/qMfQy9SnyYEvcd3VcAlzm9dxcCHuA+2lbvc0o=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 7296
+						},
+						{
+							"type": "file",
+							"name": "AI + Cursor 开发一个肺活量测试器.md",
+							"hash": "ZZ3JONmCgMxoLdQnAVWPXuNzio1un6HsXbod5Gif6X0=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 2406
+						},
+						{
+							"type": "file",
+							"name": "AI 海龟汤项目教程.md",
+							"hash": "lcDeHlghjLcm9puNmp1pyyfCpM7fK4nB4DZHvwLNdsc=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 2515
+						},
+						{
+							"type": "file",
+							"name": "README.md",
+							"hash": "YYIY3KBb70KHPYc1DIKurnlF/AAHAFPjKDkmUtmrWew=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 701
+						},
+						{
+							"type": "file",
+							"name": "🔥 企业级项目：开发 AI 恋爱大师应用 + 拥有自主规划能力的超级智能体.md",
+							"hash": "ko7jr56pB6NSvN/b/Qr6g2jFhJumT3cBmU/xazOJnpo=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 8751
+						}
+					]
+				},
+				{
+					"type": "directory",
+					"name": "AI行业资讯",
+					"files": [
+						{
+							"type": "directory",
+							"name": "2025-11",
+							"files": [
+								{
+									"type": "file",
+									"name": "2025 年 11 月 AI 资讯汇总.md",
+									"hash": "M4DkUh3+3v+o8fxHRYbRxciSOxGOD5jUXtdUQJ+Ab9s=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 48734
+								}
+							]
+						},
+						{
+							"type": "directory",
+							"name": "2025-10",
+							"files": [
+								{
+									"type": "file",
+									"name": "2025 年 10 月 AI 资讯汇总.md",
+									"hash": "sAMZms70G1SeCSUvE2bQRidKFpeDTZzIOYQEZHxleDc=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 13404
+								}
+							]
+						},
+						{
+							"type": "directory",
+							"name": "2025-09",
+							"files": [
+								{
+									"type": "file",
+									"name": "2025 年 9 月 AI 资讯汇总.md",
+									"hash": "btryrmLHlq4DuAkAADpNPWWTstmH/cdQ77zlZk6pW4E=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 11369
+								}
+							]
+						},
+						{
+							"type": "directory",
+							"name": "2025-08",
+							"files": [
+								{
+									"type": "file",
+									"name": "ChatExcel获近千万天使轮融资，全链路AI DataAgent从数据获取到价值交易打造商业闭环平台.md",
+									"hash": "E5sXW9MFPyTcK1q5n0JpTVy+Js5wV1FbQ8KFHss1APA=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 5427
+								},
+								{
+									"type": "file",
+									"name": "DeepSeek App 更新至 1.3.0 版本，新增对话生成分享图功能.md",
+									"hash": "XsVSNa+Zadl88myfoWF7f2W0ydGKdN/eHF2AcZBnbvs=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 799
+								},
+								{
+									"type": "file",
+									"name": "Kimi 鸿蒙版 App 体验升级，使用华为仓颉 markdown 解析引擎滑动帧率提升至 2.4 倍.md",
+									"hash": "dttz4g1DReaSEcajpYcoQhiFHZvzwb5MIW9bmMTBvUw=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 4381
+								},
+								{
+									"type": "file",
+									"name": "OpenAI CFO透露公司在考虑IPO 有望成科技领域最大规模IPO.md",
+									"hash": "PYGoZobCIxqPoLlFMrYe2EOb8mlN1e/UA4L86u8ez5w=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 1386
+								},
+								{
+									"type": "file",
+									"name": "会头脑风暴的 AI — 国内首个并行思考模型 问小白o4 来啦！.md",
+									"hash": "TjW22CJqIKSAv9ljuQtOMyhoDhGdNCkUBeg+WASRg34=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 6411
+								},
+								{
+									"type": "file",
+									"name": "华人团队破解Token限制，扩散模型的潜力超越自回归三倍！.md",
+									"hash": "ln5OKzz4kGMEmYCMnjXV5nYwSBgBpEF3H4rDMZhthKI=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 2385
+								},
+								{
+									"type": "file",
+									"name": "昆仑万维发布Skywork Deep Research Agent v2.md",
+									"hash": "ivFIMSZ/ognBWNO4PCrEYEtOPIwIOdCC6wwVT030AqM=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 2546
+								},
+								{
+									"type": "file",
+									"name": "智元机器人发布灵创平台：稚晖君宣布机器人二次开发“0 门槛”将至，大幅降低动作编排难度.md",
+									"hash": "mEv2Z8CqFyh6pdp4KLjWqok0a2uaS091jA9dbY3TPjY=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 1988
+								},
+								{
+									"type": "file",
+									"name": "腾讯 CodeBuddy IDE 代码助手国内版公测，DeepSeek-V3.1 最新模型免费用.md",
+									"hash": "uaU/EYLyXvaF6nO9wRtjZwZelxiVe0N8gOX/ZK2+oOQ=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 1740
+								},
+								{
+									"type": "file",
+									"name": "钉钉联手通义推出Fun-ASR语音识别大模型，可听懂家居、畜牧等十大行业黑话.md",
+									"hash": "9MgFP4FjRFCyge8psBCjqDRacgb8q38T2a9uwp3w+jE=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 3706
+								}
+							]
+						},
+						{
+							"type": "directory",
+							"name": "2025-07",
+							"files": [
+								{
+									"type": "file",
+									"name": "9B“小”模型干了票“大”的：性能超8倍参数模型，拿下23项SOTA智谱开源.md",
+									"hash": "LdJzJ+EHyf2XXru2uN8jvVXSrn+koiRJFdbuVd5GLcM=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 11919
+								},
+								{
+									"type": "file",
+									"name": "OpenAI 前 CTO的AI公司Thinking Machines Lab 获得 20 亿美元融资，估值达 120 亿美元.md",
+									"hash": "ccO6wDlLFr+aA2JVWtIV/sNt38ELLEoJiaI4R9pazK4=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 2460
+								},
+								{
+									"type": "file",
+									"name": "X 平台将允许 AI 机器人撰写社区注释，由用户反馈决定相应内容是否公开展示.md",
+									"hash": "wKukdMSdudd7ggJni8Le3bn9j8cbWgOCOlimq2cqeCc=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 1729
+								},
+								{
+									"type": "file",
+									"name": "不走寻常路的淘天技术节：AI狼人杀、Poster路演、博见社轮番上阵.md",
+									"hash": "kuUFkQcEq/0dm8/Bcc9JhehiCswdUiH+cWgGzJDwYYE=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 11713
+								},
+								{
+									"type": "file",
+									"name": "全栈国产化技术闭环初步贯通：银河麒麟操作系统与文心 4.5 系列模型开展深度技术合作.md",
+									"hash": "ZNmHuJrcOoAcHl78Tw/wo5RtxKYJ3Z7UU09fU+1IlMs=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 2378
+								},
+								{
+									"type": "file",
+									"name": "刚刚，Meta宣布正式成立「超级智能实验室」！11人豪华团队首曝光.md",
+									"hash": "w/LSbLQgdZddxnm/usqxsvUAUOlyC14GRttRfEGYIBI=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 6101
+								},
+								{
+									"type": "file",
+									"name": "微软被曝将“AI 使用量”纳入员工考核：不再是“可选项”，直接挂钩绩效.md",
+									"hash": "WOpHvJO5jKYkXFzNwB/Z8lhlqQp+mf3cQoxYhYIJRsk=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 2330
+								},
+								{
+									"type": "file",
+									"name": "英特尔 Day0 完成文心大模型 4.5 系列开源模型的端侧部署.md",
+									"hash": "YZzJrsK1KZ1zRmgg4qgUw7vDABsnUQpBvNt4MJV8Y8o=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 2104
+								},
+								{
+									"type": "file",
+									"name": "荣耀推出 AI Connect 平台：支持 MCP 和 A2A 协议，联合阿里、比亚迪、美的.md",
+									"hash": "Bhy9wiACCI4mXJgy5IxF136mo40crTuUmnivE1J7oIU=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 5965
+								},
+								{
+									"type": "file",
+									"name": "马斯克 xAI 公司补充 100 亿美元“弹药”，火力聚焦打造地表最强 AI.md",
+									"hash": "B31CHRGocm5UVv3Th8Lv81VvLpqbZbzS83XMeGw/K6A=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 1816
+								}
+							]
+						},
+						{
+							"type": "directory",
+							"name": "2025-06",
+							"files": [
+								{
+									"type": "file",
+									"name": "OpenAI 迄今最大交易落地，65 亿美元完成收购前苹果首席设计师 Jony Ive 的初创公司 io.md",
+									"hash": "NjbWGSURSF8bq8M8So2XdggTcR6SwwDeC/xgu3RJpV8=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 1907
+								},
+								{
+									"type": "file",
+									"name": "「库克接班人」官宣退休：苹果二号人物，主导Apple Watch诞生.md",
+									"hash": "7RAjIx2IXSsnt1REKMM1IUOmUpUSzxVC/uOthp3n9Aw=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 5408
+								},
+								{
+									"type": "file",
+									"name": "上桌！办公小浣熊 · 桌面版全新上线！.md",
+									"hash": "wtW5JMB9WN+nBEZrr3cRlM4qbOBJLoscZKqzTcgn7xY=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 2135
+								},
+								{
+									"type": "file",
+									"name": "全新AI表格，来了！.md",
+									"hash": "qMl9Sli0vqWkILyL0xrPKBtFsC9eQeGYUEfLwm5sZM0=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 2494
+								},
+								{
+									"type": "file",
+									"name": "奖励模型也能Scaling！上海AI Lab突破强化学习短板，提出策略判别学习新范式.md",
+									"hash": "WQL4crm65e01CuNg/kIB/bbCfggcMHwmIJ4/+5Gj5U8=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 13549
+								},
+								{
+									"type": "file",
+									"name": "微软发布 Phi-4-mini-flash-reasoning 端侧 AI 模型：10 倍吞吐量，推理能力升级.md",
+									"hash": "2gS6inHBXt7Ug086EXYkGgTgMSYv+p0BiRJeyo72Bf4=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 2948
+								},
+								{
+									"type": "file",
+									"name": "消息称英伟达最快9月推出中国特供AI芯片 黄仁勋将访问中国.md",
+									"hash": "H/BRM6KxkNgi7QV5SNDk+sFG7hR1FVyUHVzJvH1swLY=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 1138
+								},
+								{
+									"type": "file",
+									"name": "港股一天敲六个锣！“仓储机器人第一股”极智嘉IPO首日市值超210亿.md",
+									"hash": "djkr5kGH7BEmH0gYdFg3MM+YAsYtvCEs34ViS++NbEg=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 10895
+								},
+								{
+									"type": "file",
+									"name": "这届985毕业生直播带货一把好手！50余款产品热销全网供不应求.md",
+									"hash": "Ei0xnF/KttE5aJdlp+99fDI+GVRUdVsLKa9gCQBknb0=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 12058
+								},
+								{
+									"type": "file",
+									"name": "闭源主力选手拥抱开源？OpenAI 被曝最快下周推开源 AI 模型，o3 mini 级推理能力.md",
+									"hash": "6BLAY76YY0XTIrHFFHSZr87j4TQf+PfYn8w8aCouoDE=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 2236
+								}
+							]
+						},
+						{
+							"type": "directory",
+							"name": "2025-05",
+							"files": [
+								{
+									"type": "file",
+									"name": "Claude 4炸裂发布！凭什么敢称宇宙最强编程 AI？.md",
+									"hash": "d7DlyCAIiQxSvEY7QGKxyEbBPPuQ99dO0pAV5bfFg2k=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 12617
+								},
+								{
+									"type": "file",
+									"name": "炸裂！Spring AI 1.0 正式发布，让 Java 再次伟大！.md",
+									"hash": "EWM4Ibt+Apgq6AqZ7Rup9l5uZhgYfFD5pG4ksthTOa8=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 26542
+								}
+							]
+						},
+						{
+							"type": "directory",
+							"name": "2025-04",
+							"files": [
+								{
+									"type": "file",
+									"name": "5 分钟直出 46 页论文！谷歌 Deep Research 完爆 OpenAI，最强 Gemini 2.5 加持.md",
+									"hash": "YZbLk+U1GYqmDPEcdrSsLg5aPjrWnkvx1+IeG7W/REc=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 10128
+								},
+								{
+									"type": "file",
+									"name": "AI 生态的 USB 接口？阿里、腾讯全面支持 MCP.md",
+									"hash": "ng8Gq760umnuuHaTsYIS0T+iVQWpr4jXl1goH57hVJM=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 6850
+								},
+								{
+									"type": "file",
+									"name": "Cursor 迎来了强大的对手，Augment Code 实测.md",
+									"hash": "mmg/fNpGTkozGHXP+V80ECVwmT59gFB2vcMt3pmdSpU=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 9706
+								},
+								{
+									"type": "file",
+									"name": "Gemini 2.5 Pro 实测：或将成为最实用的推理模型.md",
+									"hash": "lsbI0pQdDAKA5nVG/bpVp1x+tBseQtZSPvWqp3KAUm4=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 5058
+								},
+								{
+									"type": "file",
+									"name": "Meta 深夜开源 Llama 4！首次采用 MoE，惊人千万 token 上下文，竞技场超越 DeepSeek.md",
+									"hash": "5lgnPbtbFQV0wpIq6dcecnDZmi9RLgEbny90dlT6ycM=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 14500
+								},
+								{
+									"type": "file",
+									"name": "MiniMax Audio 发布 Speech-02 模型，单次输入支持 20 万字符.md",
+									"hash": "O1H8rmxJ1uXKXPMRtGN3cLKK1u5prkIdvUNqVG3caL8=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 1250
+								},
+								{
+									"type": "file",
+									"name": "OpenAI 上线“OpenAI 学院”，已提供数十小时免费 AI 学习资源.md",
+									"hash": "D7zQhR6XPbsw2rnTUgPplVNR8sABLFG45ddtnQV+c94=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 1959
+								},
+								{
+									"type": "file",
+									"name": "Shopify 新标准：将 AI 融入日常工作，已是基本要求.md",
+									"hash": "sV8IBPdZw71OKm4DUiHqknk53H/c3BQpSC2/6q+XLOI=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 8250
+								},
+								{
+									"type": "file",
+									"name": "xAI 再更新，各项能力卓越.md",
+									"hash": "lIw+hywrUyQOW3OMpcZX3l33eF+ZcZ6+deczVZT+ET8=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 3082
+								},
+								{
+									"type": "file",
+									"name": "《聪明的机器，复杂的人心》，斯坦福 AI 报告 2025 年版的 12 个信号.md",
+									"hash": "BXTMbWc/m5BNrbuXz7Ex88Fz6gaYr6Uo5tnTTRR/1GY=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 10684
+								},
+								{
+									"type": "file",
+									"name": "一张照片生成连贯全片！Runway Gen-4 深夜发布，终于捅破 AI 视频多年的天花板.md",
+									"hash": "5uXbqwLTZ/x+BJ7E+RX0zVc1SRznlWRJfqzaolS7UBs=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 9976
+								},
+								{
+									"type": "file",
+									"name": "一张照片生成连贯全片！Runway Gen4 深夜发布，终于捅破 AI 视频多年的天花板.md",
+									"hash": "3ki+Ad/JZaQzWR6Vf5pJnHFOvmpwb5YT2xUgRBPFxNQ=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 9791
+								},
+								{
+									"type": "file",
+									"name": "亚马逊推出 Nova Act：可操控网页浏览器的 AI 智能体.md",
+									"hash": "JaeDeXoSMGjXa5NuQJa/khAwtsYZfMLgQlHT/nDs7S0=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 3685
+								},
+								{
+									"type": "file",
+									"name": "售价超 7000 元，Meta 想用眼镜取代 iPhone.md",
+									"hash": "mm7PHb2Yze7NdnxAnYQWQKmvxs5yoY1sRfslOpoLdzc=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 3667
+								},
+								{
+									"type": "file",
+									"name": "实测：阿里云百炼上线「全周期 MCP 服务」，AI 工具一站式托管.md",
+									"hash": "OVlzNX3V37belNZWta8MHGpq3UG78n+aeGTesNIDy+M=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 7284
+								},
+								{
+									"type": "file",
+									"name": "智谱发布 AutoGLM 沉思：首个免费、具备深度研究和操作能力的 AI Agent.md",
+									"hash": "F8x768uu36sG7vxCLkuRxpyikfFE9LlXsGv38i7bx+U=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 2484
+								},
+								{
+									"type": "file",
+									"name": "有史以来最大力度！苹果进军医疗，计划明年推出AI医生 - 华尔街见闻.md",
+									"hash": "e0Lzm3JxvKy1M7oY54UGTClg/i/WemsBZLCvfP74cI0=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 3084
+								},
+								{
+									"type": "file",
+									"name": "正式挑战谷歌！OpenAI 上线 ChatGPT 搜索功能.md",
+									"hash": "hIT3TAO9tkNCzrE+dxL7oDaLjEE6yGzd+iNMBnW7Wz4=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 5230
+								},
+								{
+									"type": "file",
+									"name": "百度飞桨框架 3.0 正式版发布.md",
+									"hash": "RHD8dJEuwuteXCuyZj7okwZtnzB4dc5Zcq4W9a411EM=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 2733
+								},
+								{
+									"type": "file",
+									"name": "腾讯元宝识图放大招！一次传 10 张图，朋友圈文案、电子书金句全搞定！.md",
+									"hash": "tKBUeOdwk8XRR2OK8kS0RxdZs7dZNR8+fBiY+kiPcrM=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 2785
+								},
+								{
+									"type": "file",
+									"name": "阿里秘密研发新模型将发布，影响力指标成最重要考核.md",
+									"hash": "GaUD4tOm2bKj4yliktDjkFXF9EHxZm5FsamFTKe42Oo=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 3627
+								},
+								{
+									"type": "file",
+									"name": "马云现身阿里云发声！谈科技人员责任：让 AI 更懂人类.md",
+									"hash": "2SY9NGgvjxsjYMu/tV7rKyGykMN63aCEeVpKQEF+UDw=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 3290
+								}
+							]
+						},
+						{
+							"type": "directory",
+							"name": "2025-03",
+							"files": [
+								{
+									"type": "file",
+									"name": "Claude 现已支持网络搜索功能.md",
+									"hash": "OrES+lG+44HYckd/N0dC1VH9bssrKuv4FVYQzWOQcLY=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 1869
+								},
+								{
+									"type": "file",
+									"name": "DeepSeek-V3 模型更新，各项能力全面进阶.md",
+									"hash": "/GeF1wD7vQo4s/AsDzcushMIZLSiIfOZ2T1MP8tsOFo=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 3390
+								},
+								{
+									"type": "file",
+									"name": "DeepSeek回答现在能不能入手黄金 将维持高位震荡.md",
+									"hash": "t1gF2r/EhFt/ZvvXfxRQ1iNg9qR28XImExk3MXk+WHM=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 1573
+								},
+								{
+									"type": "file",
+									"name": "DeepSeek官方辟谣：R2发布为假消息.md",
+									"hash": "sf0b6Dr6oSEs92hjvxPOO+SPSy2o8jsYy4igxjmeYBs=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 1076
+								},
+								{
+									"type": "file",
+									"name": "Ideogram 正式发布 3.0 版本模型：真实感与创意表现再突破.md",
+									"hash": "OTAS7SL70yxg8s3g2oSixPkK2gCmd8PPQDfI/4IOKak=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 1987
+								},
+								{
+									"type": "file",
+									"name": "Model Context Protocol，看这一篇就够了.md",
+									"hash": "6QUDZUWjaSIMRQz7Ue0F4/OlWuERk4TUvjTUiqfGPi0=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 27998
+								},
+								{
+									"type": "file",
+									"name": "不装了！OpenAI力促特朗普对中国AI下死手，出台“AI出口管制”.md",
+									"hash": "VBWTPIL261eLQ4ciUsCNopPzdhcen/5qodYewJZoE7A=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 10439
+								},
+								{
+									"type": "file",
+									"name": "刚刚，GPT-4o 原生图像生成上线，P 图、生图也就一嘴的事.md",
+									"hash": "1fJuWxMozB8l2TrNwHDHco9zQPTj1sjdHjyLPB8k/OE=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 13890
+								},
+								{
+									"type": "file",
+									"name": "实测 Manus：首个真干活 AI，中国造（附 50 个用例 + 拆解）.md",
+									"hash": "CIYLGUHsxnfp0dw9J8ugEddABd8lRTlXVHyuBlRP7dE=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 18607
+								},
+								{
+									"type": "file",
+									"name": "新推理模型来了！阿里 Qwen Chat 平台已上线“深度思考”功能，支持联网搜索.md",
+									"hash": "IJq0eiBMDco1Lf5FDRLpTrwVZ4ZUJvTgLD6Q2FIZDqo=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 3831
+								},
+								{
+									"type": "file",
+									"name": "用于临床工作流程的新 AI 助手，微软推出 Microsoft Dragon Copilot.md",
+									"hash": "VX6aK66hQUrxNKwK7J9M2Ja1cNdPWAiYgFL55B2FotI=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 4140
+								},
+								{
+									"type": "file",
+									"name": "百度推出两款 AI 大模型.md",
+									"hash": "oNZq8ugpLqVoYu+pXZ2dW75m2OPLgCxdm8/LOHs2le8=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 1404
+								},
+								{
+									"type": "file",
+									"name": "腾讯混元 T1 正式版发布.md",
+									"hash": "8cP3eVMznGig8Fyb2g/OndTaRvAAZIr9Vrg7P/G54rc=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 5779
+								},
+								{
+									"type": "file",
+									"name": "谷歌 Gemini 新增 Canvas 与音频概览功能，提升用户生产力.md",
+									"hash": "NKmS5D2hEJ8HiB9MQXm46AtYqrTopZ7zZNffIdqWtfo=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 3191
+								},
+								{
+									"type": "file",
+									"name": "谷歌发布 Gemini 2.5 人工智能模型，实现复杂思维.md",
+									"hash": "OqV6y96XyeG31jEBWBbdUBha2gpIWuscpRKsNfyMz88=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 2904
+								},
+								{
+									"type": "file",
+									"name": "谷歌终于登顶一次了！最强推理模型Gemini 2.5 Pro实测体验，真的有点东西.md",
+									"hash": "GOC2Sn0rry2Gti1NIiTmkN8+0JHwZxAQMGAAATBGeGw=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 10291
+								},
+								{
+									"type": "file",
+									"name": "跨境电商试练AI，DeepSeek取代了ChatGPT.md",
+									"hash": "lHeB5utFmd9dyC0XNFqWw+G464T2rdOHf1afB3E+z2I=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 11864
+								},
+								{
+									"type": "file",
+									"name": "阿里开源全新推理模型 QwQ-32B，一台 Mac 就能实现顶级推理能力.md",
+									"hash": "kXaV1mc83cDKKHww3N57vHha+A/nKYjgkWuRJ4PZpzY=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 5849
+								},
+								{
+									"type": "file",
+									"name": "马斯克进军 AI 视频，收购视频生成初创公司，4 人 13 个月打造类 Sora 模型.md",
+									"hash": "riSy+RwTS7J9Mah5iBxXnf3sctmk+sQrSTtxdVWFV0w=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 6873
+								},
+								{
+									"type": "file",
+									"name": "高校，为何最快拥抱DeepSeek？.md",
+									"hash": "89t9YkiacxmFcW29Mtf1TICGK2BfmLYRFPOLka8psB4=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 14755
+								}
+							]
+						},
+						{
+							"type": "directory",
+							"name": "2025-02",
+							"files": [
+								{
+									"type": "file",
+									"name": "Anthropic Claude 3.7 Sonnet 发布：推理能力再进化，编码效率突破天际！.md",
+									"hash": "Oew0Ak1brEH4EdqeKVHHAf4Lfh+vfaEGuSf/9OJraZk=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 8358
+								},
+								{
+									"type": "file",
+									"name": "DeepSeek“朋友圈”不断扩围：10家国内外云厂商宣布接入.md",
+									"hash": "yKA/KxtGxjtlkzUKCtkszCC/0leII4b/+1HUh+hlvrw=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 6333
+								},
+								{
+									"type": "file",
+									"name": "DeepSeek“金融朋友圈” 从“争先”到“恐后”，从“好用”到“用好”.md",
+									"hash": "u1NrnGRidTozZcY2+VIK9A93A5TdYx+Rmy/cetRVd84=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 8108
+								},
+								{
+									"type": "file",
+									"name": "DeepSeek如何搅动AI产业？.md",
+									"hash": "r12ypcRvPJ+rascvchOrjI4dUJWPzw9ElyAlO2RuYWs=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 7073
+								},
+								{
+									"type": "file",
+									"name": "DeepSeek宣布涨价！.md",
+									"hash": "M5r56sUTwtye1XaHKqoepmcf10WJr2wlW6GOA6eMz34=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 2755
+								},
+								{
+									"type": "file",
+									"name": "DeepSeek带飞科大讯飞？.md",
+									"hash": "Yr9dnu1TtkX1RpQmcDAuk/4rslc1b2/TazYkp13IKyc=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 10126
+								},
+								{
+									"type": "file",
+									"name": "DeepSeek的“服务器繁忙”让所有人抓狂，背后究竟是怎么回事.md",
+									"hash": "pleL90kjuc2fLRxbxH3Ie4GsSujM/O8eRidcUu1xF5M=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 14025
+								},
+								{
+									"type": "file",
+									"name": "DeepSeek被封杀了.md",
+									"hash": "YKwfQVbr3Y5B1mMB+80xWsUBiI39NvGvid2dhIUbiT0=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 6765
+								},
+								{
+									"type": "file",
+									"name": "DeepSeek预测：未来10年，就业前景最好的10个专业.md",
+									"hash": "eBdFzZCEN9agoQ4TGJTF/Uo1he5Yky2uwoXQZLtOrRY=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 8493
+								},
+								{
+									"type": "file",
+									"name": "DeepSeek，紧急声明.md",
+									"hash": "WAtQnvxELy2I7QnYeVEGfUw4Xnk8NvbcdMvCSj8l5cA=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 1268
+								},
+								{
+									"type": "file",
+									"name": "README.md",
+									"hash": "54OkOmXTDdHYKnhDCBP0Gnk2bnceVmzzvg1CmByfuyc=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 3514
+								},
+								{
+									"type": "file",
+									"name": "vivo与荣耀相继接入DeepSeek：AI深度融合引领手机创新潮流.md",
+									"hash": "xX+B5X0wTCIDZ6f1QWDsY4WkRqmXRa8DE/awUgZjBQw=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 3245
+								},
+								{
+									"type": "file",
+									"name": "vivo官宣：将深度融合满血版DeepSeek.md",
+									"hash": "edAmTMzo1OOUNvo+R/ltlWGFm9KlaMQut3/VP4qXyjA=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 1098
+								},
+								{
+									"type": "file",
+									"name": "不在场的DeepSeek，是巴黎AI峰会真正的主角.md",
+									"hash": "Qkvz5WTWVgfoTQ4RaKlzigOJUJUHKpOqXSs14FM/jEc=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 8559
+								},
+								{
+									"type": "file",
+									"name": "争先恐后接入DeepSeek的国产手机，它们的自研大模型怎么办？.md",
+									"hash": "/019kLJra5TUixxamInxgGbnYVsMXz2+LjFIQBRRU3g=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 9257
+								},
+								{
+									"type": "file",
+									"name": "价值千万美元的“AI.com”，会是谁给DeepSeek公司使用的呢.md",
+									"hash": "dHawnkMoVcMBEfaOthDDlpL0vMxuEKvp1fFTMIJAKZs=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 1487
+								},
+								{
+									"type": "file",
+									"name": "外资机构看DeepSeek：提振中国股市 机会藏在这些领域.md",
+									"hash": "aU9kZwMoUWgLNReaYc8WIrftAkx2exnoC4zRaOVbS20=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 5321
+								},
+								{
+									"type": "file",
+									"name": "多家车企接入AI大模型DeepSeek 智能汽车再进一步.md",
+									"hash": "4xdo0iAmExEt++5FwM0Q1Qh4U289gCsRkY/kkpo+VU4=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 2153
+								},
+								{
+									"type": "file",
+									"name": "如何利用DeepSeek翻身？抓住AI红利，普通人也能逆袭的3个方向.md",
+									"hash": "sCH0NeKK+11v9pfXllwCAjQUyMTqJKiNq8dCi8YrXfY=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 4683
+								},
+								{
+									"type": "file",
+									"name": "日本如何看待Deepseek.md",
+									"hash": "seMMZtx44hvrORe1Dk2V0kvgefql6skuFIS5jRwgxmA=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 5025
+								},
+								{
+									"type": "file",
+									"name": "深度求索正在物色韩国人工智能人才，展开确保人才的战争.md",
+									"hash": "Gsdylb0KSoQ6Cdr6QvMQdyWLxzqW5gg8rV7NejgHB2s=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 2069
+								},
+								{
+									"type": "file",
+									"name": "清华大学：普通人如何抓住DeepSeek红利2025.md",
+									"hash": "dob4d0IrpElsge22+jBz3UtSKKdTrcbi/APrvIdcFBc=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 8399
+								},
+								{
+									"type": "file",
+									"name": "点赞收藏！DeepSeek在GitHub星标量已超OpenAI.md",
+									"hash": "DpngehLs3qs3Xj1oslxbUUr4f4BCuOup0XB17iJkCOM=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 4448
+								},
+								{
+									"type": "file",
+									"name": "爆冷，DeepSeek出局，苹果AI国行版将与阿里合作.md",
+									"hash": "8dBGfTNIeAOpAXs23ESlPIezxwekNYdAYAO6l44dHh8=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 5936
+								},
+								{
+									"type": "file",
+									"name": "看短剧、“交朋友”，DeepSeek挤进中老年社交圈.md",
+									"hash": "koSgsGItrfHHGiInQnj5FbydKcCVliYiKjKCwAqiVaM=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 11327
+								},
+								{
+									"type": "file",
+									"name": "被DeepSeek刺激到了？文心一言、ChatGPT同时宣布：免费！ .md",
+									"hash": "cBQY94tUzXENZdPmcE/82fMumR1Zmb7NXr3csoUENew=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 2117
+								},
+								{
+									"type": "file",
+									"name": "运营商全面接入DeepSeek意味着什么？.md",
+									"hash": "GEiJj7Vp4SMSRTh2Xujf0SAn/va1MhnSmiL0svclDNg=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 5266
+								},
+								{
+									"type": "file",
+									"name": "阿里 Qwen 首个推理模型亮相！.md",
+									"hash": "+PsTg4UlH+zKdoCwU35C0EyDm9Ab+BwaUxUnuYR0pf4=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 1905
+								},
+								{
+									"type": "file",
+									"name": "雷军：钦佩DeepSeek取得的成就，每个人可能都要学习AI知识.md",
+									"hash": "3WYBGAwAMqTCje15Rx20qBrD6A9/CSSpaanaY9HM1e8=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 3577
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "directory",
+					"name": "AI应用场景",
+					"files": [
+						{
+							"type": "directory",
+							"name": "AI + 编程开发",
+							"files": [
+								{
+									"type": "file",
+									"name": "1 分钟生成架构图？程序员 AI 绘图保姆级教程.md",
+									"hash": "VT2Brn8/OX3beRLp5Kad23Q+fyYTXirDbDpn7PJkYi8=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 23756
+								},
+								{
+									"type": "file",
+									"name": "3 小时做游戏，10 天狂赚 28 万！程序员用 AI 躺赚？.md",
+									"hash": "Q8jH5Zwl9i6ZWJ5CMd3CO937PdzUqjnul7O74DdUdoY=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 7683
+								},
+								{
+									"type": "file",
+									"name": "DeepSeek接入Python，一般电脑也能飞速跑，确实可以封神了！.md",
+									"hash": "zTHh1sIDgNPCLTfznBqKhQVBHMl86kwcw58vQST5HyI=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 5397
+								},
+								{
+									"type": "file",
+									"name": "DeepSeek装进VSCode，编程非常丝滑！.md",
+									"hash": "hFV+c4+UzKmln29Cj2ivLwV2l+q9P8bSGYCiLujomrI=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 4095
+								},
+								{
+									"type": "file",
+									"name": "教你用DeepSeek+Clien，从0到1开发一个APP.md",
+									"hash": "ZxWghmK4g0Q2/Tv5qGDWaWZl0P0BhRnpkfEd/vrQ4fw=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 1943
+								},
+								{
+									"type": "file",
+									"name": "💗用 DeepSeek 给对象做个网站，她一定感动坏了.md",
+									"hash": "g1/NDtWDdcZ4u2l5bkx+kL6POYHNgqUGWjUo+8QrEXs=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 2642
+								}
+							]
+						},
+						{
+							"type": "directory",
+							"name": "AI + 理财",
+							"files": [
+								{
+									"type": "file",
+									"name": "DeepSeek告诉我：30岁到40岁，一般会拥有这么多的存款.md",
+									"hash": "dOhI/42IGf6WyCOEPvbgkwch2chzpzETb1XfZc+e00c=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 5563
+								},
+								{
+									"type": "file",
+									"name": "普通人如何通过炒股买基金赚到100万？.md",
+									"hash": "xv++d8tZsQuc77rqMmmJVkVxEVDFIjpoRfkxIHIbzvk=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 6594
+								},
+								{
+									"type": "file",
+									"name": "用Deepseek回答：如果有100万闲钱，几年内不用，该怎么理财？.md",
+									"hash": "SsKkji6a+3rtPvIKRRpyYG9523XkqOPOMlNUV9oqRF8=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 16807
+								},
+								{
+									"type": "file",
+									"name": "用DeepSeek搞钱，日赚百万.md",
+									"hash": "8vd52udszw0FHTfBN6RUEX5Ib8Dg1vk96Dpqq5ejdTM=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 17765
+								}
+							]
+						},
+						{
+							"type": "directory",
+							"name": "AI + 办公效率",
+							"files": [
+								{
+									"type": "file",
+									"name": "DeepSeek R1 + 个人知识库，直接起飞！.md",
+									"hash": "Ic6viIVtaxL0EFsyx0S1/L5KfYB1NXP2ix5w8uK6TqQ=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 5478
+								},
+								{
+									"type": "file",
+									"name": "DeepSeek嵌入到Excel，提升10倍工作效率，太牛了！.md",
+									"hash": "SBWO6RKZYiQuqE7YsKymVPQa3994hcZAf0F8REBwBNk=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 3457
+								},
+								{
+									"type": "file",
+									"name": "DeepSeek配合KIMI，自动生成PPT，感觉自己要失业了！.md",
+									"hash": "Hiy0tYs0QvpWYxP7cG+5zTnl2Uctj0ISdtpSvVz4GvU=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 2803
+								},
+								{
+									"type": "file",
+									"name": "WPS里装上deepseek，简直就是办公神器.md",
+									"hash": "rM3BBJJX4PAJQBh6hU4Un3YWEdq8SQ84xJFPjZs/Cm8=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 10694
+								},
+								{
+									"type": "file",
+									"name": "利用deepseek建立专属销售知识库.md",
+									"hash": "bdGQsZGFHfyo6DA0rSRZo5bCHWMtFAQs9iQDRGLdkqA=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 630
+								},
+								{
+									"type": "file",
+									"name": "如何用DeepSeek更高效地工作：10个实用技巧.md",
+									"hash": "WZWmtzbBiQpG1DJj9jNA1/9OtWhC+gqdKRZOoYkOqEo=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 6164
+								},
+								{
+									"type": "file",
+									"name": "手把手教你在word中接入deepseek，秒生文档材料.md",
+									"hash": "9YHL99GGT5EXMuu7o7fvBM2Qv41o03rtGCSvQIk6cOw=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 9941
+								},
+								{
+									"type": "file",
+									"name": "教师必备DeepSeek使用指南来了！5大教学应用场景+实操案例+隐藏用法.md",
+									"hash": "Uevs5xivXgqhprpt/CsEu5Y8Hg19D+vtkuvjLBGfZJE=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 9528
+								},
+								{
+									"type": "file",
+									"name": "法律人保姆级deepseek使用指南（附指令版）.md",
+									"hash": "CCocZS34pIwHDH3TAzuyO0QboSTcFT5EXNUC1T0nI8k=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 6405
+								}
+							]
+						},
+						{
+							"type": "directory",
+							"name": "AI + 创意设计",
+							"files": [
+								{
+									"type": "file",
+									"name": "5 个不得不收藏的 Deepseek 王炸组合！.md",
+									"hash": "rOK3iN0+BU+dd3zpELOI4/JqH9fOGY+5QvCyS9MdFo8=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 6388
+								},
+								{
+									"type": "file",
+									"name": "deepseek+数字人王炸组合使用方法.md",
+									"hash": "DWdBwCXgBlkIDRRUMgof2rGctOYGJymAB7tz3tya7rg=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 2256
+								},
+								{
+									"type": "file",
+									"name": "DeepSeek一句话搞定修图难题.md",
+									"hash": "lP3WEAyv0Rw7pNcC7zZfEP36KkG4qmTmyubx5mq34lw=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 971
+								},
+								{
+									"type": "file",
+									"name": "和 Deepseek 联手，做个哪吒的乾坤圈视频.md",
+									"hash": "0Hf0vJorpOM/I+s73XdgfTi/7yoociA363Or7rmck4w=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 6855
+								},
+								{
+									"type": "file",
+									"name": "用 deepseek 做 AI 视频，绝了，和抄作业一样简单！.md",
+									"hash": "908+PKQe0cDWwwjBkVLNeJRS0kC8utc6Cmxb4GwfVMo=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 4163
+								},
+								{
+									"type": "file",
+									"name": "绝绝子！用deepseek做AI视频，涨粉10W+（附保姆级教程）.md",
+									"hash": "wQ3IjuMvePCbmx5sgkr69QvJX/ATZEIX1fI06Ic0tuQ=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 5113
+								},
+								{
+									"type": "file",
+									"name": "这怕是全网最强的 DeepSeek 图片教程吧，赶紧收藏了！.md",
+									"hash": "CbRtc64Ou/VSOdWouoXrObo+tRuR4hql+n+7b3q4M0s=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 7917
+								}
+							]
+						},
+						{
+							"type": "directory",
+							"name": "AI + 内容创作",
+							"files": [
+								{
+									"type": "file",
+									"name": "3秒让DeepSeek写出爆款小红书.md",
+									"hash": "bf8YnmqmKS/l+m+4YPnztTBMfXfHcJ1jm1WvAIqon5o=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 1726
+								},
+								{
+									"type": "file",
+									"name": "AI写小说怎么写？deepseek帮你写小说教程.md",
+									"hash": "oqpEPH4iL8OzFxRJr80GTtyW2Rw4OGw0v9j/qf09ymU=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 3472
+								},
+								{
+									"type": "file",
+									"name": "DeepSeek使用指南：提升公文、新闻与广告文案写作效率的三大技巧 .md",
+									"hash": "w2buNv596E4uygmljnmabtb3HVV58aesz/3YSKA4OUw=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 3838
+								},
+								{
+									"type": "file",
+									"name": "人有多大胆，地有多大产：如何用DeepSeek写长篇小说.md",
+									"hash": "NRKPbqz5evD02z2qPS6ljmVkrr6UL56N67hlUgeZE0A=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 3479
+								},
+								{
+									"type": "file",
+									"name": "如何利用DeepSeek进行高效内容创作.md",
+									"hash": "KTt0rXITH6SnR9lggkgM4Q9qNP3CX6w60Ouq4WfoXZw=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 6853
+								},
+								{
+									"type": "file",
+									"name": "用DeepSeek做小红书真的太牛了！轻轻松松打造爆款笔记.md",
+									"hash": "d/YGnEeR2r4SBCnXElspnS0Zo6YqdTE/z1Rzuq5VOLY=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 12068
+								},
+								{
+									"type": "file",
+									"name": "用DeepSeek写文章？这4个骚操作让你躺平也能出爆款！（含提示词）.md",
+									"hash": "Nt2pMHi/pQhaePfpEJbwD5QaRUx8Kcw2jCrdcRLIXmQ=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 3952
+								}
+							]
+						},
+						{
+							"type": "file",
+							"name": "README.md",
+							"hash": "0+Go2KG0KkcnMPvEgQ/VKJUEXxvlBgFUiK96xMV0esw=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 3757
+						}
+					]
+				},
+				{
+					"type": "directory",
+					"name": "关于DeepSeek",
+					"files": [
+						{
+							"type": "file",
+							"name": "DeepSeek 创始团队介绍.md",
+							"hash": "y+eUXFaWLVDVgv6xey72mGo9gq2B9xiNtUkRFSRbm4w=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 5943
+						},
+						{
+							"type": "file",
+							"name": "DeepSeek 发展历程.md",
+							"hash": "57KzNQcw0mHejsByDQyWHcqyfEGRXHWFg8wMQREl5nA=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 13410
+						},
+						{
+							"type": "file",
+							"name": "README.md",
+							"hash": "RGf11zRV014on3pM/PrAl7XjIMSWFKFJcT8UfKQPhLI=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 361
+						},
+						{
+							"type": "file",
+							"name": "什么是 DeepSeek.md",
+							"hash": "GDBBQxvy86160WicEUQow+O8Vkf2bl211Lua9Mlsh88=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 13017
+						}
+					]
+				},
+				{
+					"type": "directory",
+					"name": "鱼皮的 AI 指南",
+					"files": [
+						{
+							"type": "file",
+							"name": "鱼皮的 AI 指南 - 0、开篇.md",
+							"hash": "ApaPtHKwSC4cqJr5uyZL2hdmZ1VefdH+iUxmZhmpP0U=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 1999
+						},
+						{
+							"type": "file",
+							"name": "鱼皮的 AI 指南 - 1、AI 核心概念.md",
+							"hash": "qFrPXcQj7rTdKSMNqhmP9vVFtPfpm+4wfEmdGRpr99Y=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 8706
+						},
+						{
+							"type": "file",
+							"name": "鱼皮的 AI 指南 - 2、AI 实用工具.md",
+							"hash": "Z6ZQIeFctANFFLY7lLDLcE8mcuqVUVANoRWgh+cBaDM=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 5316
+						},
+						{
+							"type": "file",
+							"name": "鱼皮的 AI 指南 - 3、AI 编程技巧.md",
+							"hash": "pqOwFx4Z0i7ydFfgruRQ2wrj6jskaRdWMEjaoBOJq0A=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 5508
+						},
+						{
+							"type": "file",
+							"name": "鱼皮的 AI 指南 - 4、AI 编程技术.md",
+							"hash": "p8NaZLcRYWpBNW/7FPMXzUSkamGpGpgTpwYGWzynAk4=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 11885
+						}
+					]
+				},
+				{
+					"type": "file",
+					"name": "README.md",
+					"hash": "nE9dlTvESRzOWXPwzOA/Sm/GSnKFgDw6ltnSYZZIzOo=",
+					"time": "1985-10-26T08:15:00.000Z",
+					"size": 30396
+				}
+			]
+		},
+		{
+			"type": "directory",
+			"name": "image",
+			"files": [
+				{
+					"type": "file",
+					"name": "11_11.png",
+					"hash": "tzQGwjOW092Kn08bvk4LPpYySO2fGutwTlcjKzqyQV8=",
+					"time": "1985-10-26T08:15:00.000Z",
+					"size": 300941
+				},
+				{
+					"type": "file",
+					"name": "coupon.jpg",
+					"hash": "RLuAZ+iS1iVIHXdylLsBA5BgpHRtwqUHoAuqS3WfaqQ=",
+					"time": "1985-10-26T08:15:00.000Z",
+					"size": 187181
+				},
+				{
+					"type": "file",
+					"name": "join_us.png",
+					"hash": "OYbx5ZMTP/2hrk+59XYAa5jwLnTnYdF19fYYJxOLHqo=",
+					"time": "1985-10-26T08:15:00.000Z",
+					"size": 15882
+				},
+				{
+					"type": "file",
+					"name": "sdk_project.png",
+					"hash": "paQLy6zYT0vhfNcR17+gGC2Uo9bPEGm8HsInzBkc34s=",
+					"time": "1985-10-26T08:15:00.000Z",
+					"size": 211481
+				}
+			]
+		},
+		{
+			"type": "directory",
+			"name": "translations",
+			"files": [
+				{
+					"type": "directory",
+					"name": "zh-TW",
+					"files": [
+						{
+							"type": "directory",
+							"name": "Vibe Coding 零基础教程",
+							"files": [
+								{
+									"type": "directory",
+									"name": "10 编程工具",
+									"files": [
+										{
+											"type": "directory",
+											"name": "工具实战",
+											"files": [
+												{
+													"type": "file",
+													"name": "Agent Skills：通用 AI 技能库.md",
+													"hash": "QbPWG/EB23HHMWvDRy7/d52stDF6wMNqfE8firI6SZU=",
+													"time": "1985-10-26T08:15:00.000Z",
+													"size": 13420
+												},
+												{
+													"type": "file",
+													"name": "Dify：零代码 AI 应用开发平台.md",
+													"hash": "/76EoOg9Z4PBe7RrFBEcCxGyk7tbTx4k0TSVwgyhudE=",
+													"time": "1985-10-26T08:15:00.000Z",
+													"size": 12365
+												},
+												{
+													"type": "file",
+													"name": "Gemini CLI 首测：免费开源很香，但坑点很多！.md",
+													"hash": "AV4ih4yDmjRSaK5AAP+ldZeMDzgGAgz0jAFxM/B6u3U=",
+													"time": "1985-10-26T08:15:00.000Z",
+													"size": 13277
+												},
+												{
+													"type": "file",
+													"name": "OpenCode：开源免费的 AI 命令行工具实测.md",
+													"hash": "N1OjlwcZqd5VNqXnuOaaI7cE8/zB2q2AFNPrL4ooK3c=",
+													"time": "1985-10-26T08:15:00.000Z",
+													"size": 5709
+												},
+												{
+													"type": "file",
+													"name": "OpenSpec：轻量规范开发框架.md",
+													"hash": "H1CmbBfqwMMklhrJX7uJ9HoJyqj+lvsLrNeR5Md5jB8=",
+													"time": "1985-10-26T08:15:00.000Z",
+													"size": 6956
+												},
+												{
+													"type": "file",
+													"name": "Spec-kit：规范驱动开发框架.md",
+													"hash": "46eFwlDr92BLffUMoIwcwT2a++io2ZnWHh/R9M3+49U=",
+													"time": "1985-10-26T08:15:00.000Z",
+													"size": 9240
+												},
+												{
+													"type": "file",
+													"name": "Superpowers：核心技能库.md",
+													"hash": "Oz0ibL9fwBvBAL+aJcqJG1QcE5FHMMMLuevCQR886uo=",
+													"time": "1985-10-26T08:15:00.000Z",
+													"size": 7889
+												},
+												{
+													"type": "file",
+													"name": "TRAE SOLO：AI 主导的全栈开发工具.md",
+													"hash": "TxHsLoZivFrV6KHTcIA+lHZUec4B1rpsNSH84OWLTYs=",
+													"time": "1985-10-26T08:15:00.000Z",
+													"size": 15706
+												}
+											]
+										},
+										{
+											"type": "file",
+											"name": "00 AI 编程工具大全.md",
+											"hash": "R8XVg2LEm9I+++HrAkEDs5tkwpO8n8Fvi2IRFqXtT9s=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 6963
+										},
+										{
+											"type": "file",
+											"name": "01 AI 模型选择指南.md",
+											"hash": "QbSoZ8rNi/w5/JXmGRMKp4NOm8Hrx+OigAG+/RJm374=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 13734
+										},
+										{
+											"type": "file",
+											"name": "02 AI 零代码平台.md",
+											"hash": "4f8keSFMK+PeK0xPlyzn5l2i9hOAmd+kIZIct+trM00=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 15932
+										},
+										{
+											"type": "file",
+											"name": "03 AI 智能体平台.md",
+											"hash": "a5J5Twq/LVObJnyMPDQEhS/K2n1QT4PdPqt8TOP05mY=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 13648
+										},
+										{
+											"type": "file",
+											"name": "04 AI 代码编辑器.md",
+											"hash": "qcnkox5yASVfq8Ba/yD2E1ANrgbKf2VGkly+iCTZlEk=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 16215
+										},
+										{
+											"type": "file",
+											"name": "05 AI 命令行编程工具.md",
+											"hash": "czJlCwPLLFKuc0QmDGJOCxc2UqAWxlEkuc3CxwLWYDQ=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 16248
+										},
+										{
+											"type": "file",
+											"name": "06 AI IDE 插件.md",
+											"hash": "SfTfepOYnzu+K0MlaMpiU6/wQzPY0cyCDb21y8dlklg=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 9865
+										},
+										{
+											"type": "file",
+											"name": "08 AI 辅助工具集.md",
+											"hash": "buxPerzhzW0d4UAHfcnt1Vb3sH++b1IPjeo7XKZM43M=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 15275
+										},
+										{
+											"type": "file",
+											"name": "09 我的 AI 工具箱推荐.md",
+											"hash": "lSYUxBUVaF5PjNNNY0soP1THpl1HtWI4KHhdv28oYbY=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 15457
+										},
+										{
+											"type": "file",
+											"name": "10 优质 AI 编程扩展推荐.md",
+											"hash": "8/JrLoNTTve4EuSbe2a92SsMqIY9sDbyupW0Nm6IVCE=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 14804
+										}
+									]
+								},
+								{
+									"type": "directory",
+									"name": "20 项目实战",
+									"files": [
+										{
+											"type": "directory",
+											"name": "鱼皮的原创项目",
+											"files": [
+												{
+													"type": "file",
+													"name": "AI 创意应用 - 互联网数字墓园项目.md",
+													"hash": "iAFm4UY+h8V4z8pidZNa29KYSMKPu2zy8OaYwmAt7iQ=",
+													"time": "1985-10-26T08:15:00.000Z",
+													"size": 5955
+												},
+												{
+													"type": "file",
+													"name": "AI 创意应用 - 高考分数预测器项目.md",
+													"hash": "D51q6YeNRz8a1ln5swRwzId2ZuvxujCdumfpSsnHK4s=",
+													"time": "1985-10-26T08:15:00.000Z",
+													"size": 5875
+												},
+												{
+													"type": "file",
+													"name": "Kimi K2 - AI 文档阅读助手项目实战.md",
+													"hash": "NSFx/IOq+Lf/76YalhcMjolkXk4vg615ysUkWIZt/6w=",
+													"time": "1985-10-26T08:15:00.000Z",
+													"size": 6452
+												},
+												{
+													"type": "file",
+													"name": "Spring AI - AI 超级智能体项目实战.md",
+													"hash": "lF3Jo0tQvcvC8skm2NnArHqijWj8ytdIu2bV6e60SHg=",
+													"time": "1985-10-26T08:15:00.000Z",
+													"size": 9645
+												},
+												{
+													"type": "file",
+													"name": "TRAE - AI 学习英雄小程序实战.md",
+													"hash": "1vG65d7fJp5tLRjVxe9uzBW5KYUR2aJgtSl7kojrnfY=",
+													"time": "1985-10-26T08:15:00.000Z",
+													"size": 15626
+												},
+												{
+													"type": "file",
+													"name": "Vercel AI 网关 - AI 减压小能手项目实战.md",
+													"hash": "PL1KqkMqBhezdIXaMXNmgzMJYt0HTtceu5R3LhIeQis=",
+													"time": "1985-10-26T08:15:00.000Z",
+													"size": 12691
+												}
+											]
+										},
+										{
+											"type": "file",
+											"name": "00 Vibe Coding 项目实战导读.md",
+											"hash": "XEnIhrR6G9qj+2OYsKC5RK0Bnn7/RyLlYfKQXxY25kY=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 6065
+										},
+										{
+											"type": "file",
+											"name": "01 Vibe Coding 项目开发流程.md",
+											"hash": "Njy7D0kE0PugRTM751+y8/FOfeNdup/DtS2V4NrKjCk=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 16661
+										},
+										{
+											"type": "file",
+											"name": "02 Vibe Coding 个人工具开发.md",
+											"hash": "6aJmudaiUw0tJ1Kkl++lVVw//Fec27f3nhKEeu6TIrA=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 16774
+										},
+										{
+											"type": "file",
+											"name": "03 Vibe Coding AI 应用开发.md",
+											"hash": "EoS+qeTVz+A5dk2vJJuPBavxF4aONrh0HgJEnI96mJE=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 15989
+										},
+										{
+											"type": "file",
+											"name": "04 Vibe Coding 全栈应用开发.md",
+											"hash": "ZqGLs4TMmNi1HT/Vtcawt00veaNvkiJPVwurFdhWIQ0=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 16024
+										},
+										{
+											"type": "file",
+											"name": "05 Vibe Coding 小程序开发.md",
+											"hash": "QSdxCSeeodk2+fstWONlWFq4spDB0F/El9YswYOgw8g=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 16642
+										},
+										{
+											"type": "file",
+											"name": "06 项目部署上线教程.md",
+											"hash": "jGqsK40toyCKhOrlK1zlHJWS0GQWzd5y6X20jy1Am6k=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 13812
+										},
+										{
+											"type": "file",
+											"name": "10 Vibe Coding 项目灵感大全.md",
+											"hash": "muOfHR4uwMdglp3oU6MNJgmuYSiUVoO3kWiZOO0O7xA=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 17848
+										},
+										{
+											"type": "file",
+											"name": "进阶 | 企业级 AI 编程实战项目.md",
+											"hash": "1l1+B3BK04im1C+jd/CL8t0/ru0MaRFu65oAqHxdvcw=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 10394
+										},
+										{
+											"type": "file",
+											"name": "进阶 | 企业项目开发流程.md",
+											"hash": "D0UeZmd2Djvc7AhbshF6CSe0YDZJ2kytArLukAAkEMc=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 14867
+										}
+									]
+								},
+								{
+									"type": "directory",
+									"name": "30 经验技巧",
+									"files": [
+										{
+											"type": "file",
+											"name": "00 Vibe Coding 经验技巧总览.md",
+											"hash": "ZGNT7Gz9jC0kp+05tu4IjELmDzgYvrDmg376fiqwEfg=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 4892
+										},
+										{
+											"type": "file",
+											"name": "01 Vibe Coding 五大核心心法.md",
+											"hash": "A3MdplgchBZ17aFWTmkH3RXwWNn/7IxSmNcA/g8nFyg=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 16532
+										},
+										{
+											"type": "file",
+											"name": "02 Vibe Coding 对话工程技巧.md",
+											"hash": "/7Dn9TsvfR8zoCZoOfLvwpnSkT8MGMFIFDXkp+Qe/Q4=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 16994
+										},
+										{
+											"type": "file",
+											"name": "03 Vibe Coding 上下文管理技巧.md",
+											"hash": "CEQ1/ftn9wFzUmrgvdnaqttONM/7BZRYhiqcgvE/hWY=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 15790
+										},
+										{
+											"type": "file",
+											"name": "04 Vibe Coding 幻觉和死循环处理.md",
+											"hash": "Y1qY2ug+ndLvDJFZbSFNycaYu9CvSijmi8FiKlpNJBw=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 16598
+										},
+										{
+											"type": "file",
+											"name": "05 Vibe Coding 效率提升技巧.md",
+											"hash": "nKy239jiwbaRVgJ3AGMWil3ecqGjNsHphxcywsZqjy4=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 15398
+										},
+										{
+											"type": "file",
+											"name": "06 Vibe Coding 代码质量保障.md",
+											"hash": "WCrjrJQhkZ5Naoxyxkgt9/zfu8jhStvgOeDtGK9MBpU=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 16771
+										},
+										{
+											"type": "file",
+											"name": "07 Vibe Coding 代码重构技巧.md",
+											"hash": "2PQtxn5w+82lWyhF0gSxs/a+HCrj+QIfIiaR1QZfX8k=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 16425
+										},
+										{
+											"type": "file",
+											"name": "08 Vibe Coding 性能优化技巧.md",
+											"hash": "/V497nb5baD+50GrXbiwRtOwKfRB5C2zO4kjlEMiukg=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 15940
+										},
+										{
+											"type": "file",
+											"name": "09 Vibe Coding 安全防护技巧.md",
+											"hash": "+OCwM2xhyAm6iMxcludihuMcOZygnsREqDV7HYsdDdY=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 14789
+										},
+										{
+											"type": "file",
+											"name": "10 Vibe Coding 成本控制技巧.md",
+											"hash": "m4pMdxsnxeyrW6wxT8n9mm3Ak7WuAbxBpqpIar8dElc=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 14905
+										},
+										{
+											"type": "file",
+											"name": "11 Vibe Coding 团队协作技巧.md",
+											"hash": "vn3WPv3akhqKCRsHRI2EwM0zMZ68TXoW2rAY20D2tFA=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 16653
+										},
+										{
+											"type": "file",
+											"name": "12 Vibe Coding 网站美化技巧.md",
+											"hash": "v1YUCRykRRNB3Oa4MymNb/waD27qp66MSTCIa6X0sEs=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 13187
+										}
+									]
+								},
+								{
+									"type": "directory",
+									"name": "40 编程学习",
+									"files": [
+										{
+											"type": "file",
+											"name": "01 编程学习路线.md",
+											"hash": "mmKg7cv+5dR65aIu818oJwGP+zmj+gVYBP4WKqqGItE=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 4184
+										},
+										{
+											"type": "file",
+											"name": "02 编程知识百科.md",
+											"hash": "A5NhCzpjP9gNwjMWZK+iiaIWkqc03sKwou5HvX9+1qQ=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 3648
+										},
+										{
+											"type": "file",
+											"name": "03 编程资源大全.md",
+											"hash": "UmRsPQu5PgXVjRrYw9b4A455Vy8DhBI3x+XFuw0r9b8=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 10877
+										},
+										{
+											"type": "file",
+											"name": "04 AI 编程技术.md",
+											"hash": "sD9eYz2HIhmBB6HMLiH+ISBcwpgiGhUAGoSPIEd2SdA=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 15152
+										},
+										{
+											"type": "file",
+											"name": "05 AI 绘图指南.md",
+											"hash": "3Kz73qw5Zq8WiiMU2IRZY5lXie2KKDjXug+hGj5P9tE=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 13976
+										},
+										{
+											"type": "file",
+											"name": "06 AI 应用开发面试题.md",
+											"hash": "Av9jRvcf6tVnxvRxpt/9Rn3sy9qAQEY48fSikcxCDcw=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 11260
+										},
+										{
+											"type": "file",
+											"name": "07 程序员简历模板.md",
+											"hash": "f24A8Z+HoXe8z3o7Sv4V0bOPMwaA1EWB2QIyJiPge9U=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 8856
+										},
+										{
+											"type": "file",
+											"name": "08 程序员面试刷题.md",
+											"hash": "MVCeQrzJe5Mrg6oX84bMupCN/2lXeRTGkr+TEiFOYU4=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 10152
+										},
+										{
+											"type": "file",
+											"name": "09 程序员工作技巧.md",
+											"hash": "UNhrYbNV4GZBlTx7fpsadDoHa5OUTAdoom2uB/qdgC4=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 14347
+										},
+										{
+											"type": "file",
+											"name": "10 程序员成长大法.md",
+											"hash": "N3sxd9dbKbuEiioWIkjykd7LuBN3dD2FLy1NvtIF74A=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 11291
+										},
+										{
+											"type": "file",
+											"name": "11 编程工具大全.md",
+											"hash": "FBeDHiiOXgwt+nk980egUc7nyA7cY0JrbcPxyCf3B7I=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 6666
+										},
+										{
+											"type": "file",
+											"name": "AI 时代程序员必须做的 20 件事.md",
+											"hash": "+5rQfuW9wni2RBPrSrSoCVmInIwk6tb1295+gOGrSPE=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 7530
+										},
+										{
+											"type": "file",
+											"name": "MCP 服务开发.md",
+											"hash": "JPXCyI7z0rh5SKlCMbI8DuQVlAsMmB2PYvoJEOT8dUY=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 8345
+										},
+										{
+											"type": "file",
+											"name": "团队研发规范.md",
+											"hash": "gjjkYShkYVkSxhy/IXWsH2kAr3kpKlCG6Aymb3GCNMg=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 7327
+										}
+									]
+								},
+								{
+									"type": "directory",
+									"name": "50 产品变现",
+									"files": [
+										{
+											"type": "file",
+											"name": "00 产品变现导读.md",
+											"hash": "1WM2XH7+HGnml06ED6TD0Qi6bv/U+K/6uKkHxOXW4JE=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 5436
+										},
+										{
+											"type": "file",
+											"name": "01 为什么要做产品变现？.md",
+											"hash": "SHVAKr9azNSFvTe154onOW6w+aVpZ7W9oiQnQhjgDug=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 9705
+										},
+										{
+											"type": "file",
+											"name": "02 需求分析和产品规划.md",
+											"hash": "DsWhcIuXxGcBttKQ1rISJDZ72fvabbbZ3VasApirkpc=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 10547
+										},
+										{
+											"type": "file",
+											"name": "03 文档沉淀和知识管理.md",
+											"hash": "QP1K1kSGaC4OY45Gcr/NAf6XWfgwIgrgXh4lUi4qcmU=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 18019
+										},
+										{
+											"type": "file",
+											"name": "04 技术选型实战指南.md",
+											"hash": "No+zU/pO0zIS9YalqLBvj9+U9R+2iVwxqhJJXRfs+TQ=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 17682
+										},
+										{
+											"type": "file",
+											"name": "05 系统架构设计实践.md",
+											"hash": "ZNI3jHvWCTVxzDfntwmw+enD3oJB4VzDO7pvtGG3k0k=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 15627
+										},
+										{
+											"type": "file",
+											"name": "06 项目研发流程选择.md",
+											"hash": "u0t8JY+SZBQmQbYmUbMo4sYXO1mEIwuzPHpkY9SV060=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 17680
+										},
+										{
+											"type": "file",
+											"name": "07 产品盈利模式设计.md",
+											"hash": "f3VeTbRzuOMO2qHicBZnyoKBg+hrb6APfNYOrOYPECM=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 10924
+										},
+										{
+											"type": "file",
+											"name": "08 产品付费策略设计.md",
+											"hash": "eM7Z7Ufp9ZqfdraovPBDBzsfdX+HkqjiuWg/qYDLe60=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 14363
+										},
+										{
+											"type": "file",
+											"name": "09 SEO 搜索引擎优化实战.md",
+											"hash": "V8DZCBMqeomQ1M1iCwxH2BrAT3UGAEdEOcW5XK9CCM8=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 12973
+										},
+										{
+											"type": "file",
+											"name": "我的个人站长实战经验.md",
+											"hash": "UZx5zZRlYM2UjbtUVBzZ0nx/d6+5+FMn7r8CTn3ZbK4=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 15605
+										},
+										{
+											"type": "file",
+											"name": "我的自媒体涨粉运营之路.md",
+											"hash": "gYTw24FoO3e9EUWZhM/gN5eePLsdpR0IQdK/12yMGYg=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 15890
+										},
+										{
+											"type": "file",
+											"name": "我的自媒体起号经验.md",
+											"hash": "4oZAa67wIdE3S6RS+SGh9FFYyxh4Ec7GFDnjP/X1OOU=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 13377
+										},
+										{
+											"type": "file",
+											"name": "系统监控告警实践.md",
+											"hash": "ljez0LnZsUvW/9cZz3mNjQh2+pelDTqpLDyDRrcqghE=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 7404
+										},
+										{
+											"type": "file",
+											"name": "网站数据保护实践.md",
+											"hash": "4D4filaldjS9ZlK7f8b58d2sm1PKzvoXXp3REJND3QA=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 7527
+										},
+										{
+											"type": "file",
+											"name": "网站数据分析实战.md",
+											"hash": "36qQdJx0ETd8/vLwSXu2zx3W3btls9CcoI56/xavrsY=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 7654
+										}
+									]
+								},
+								{
+									"type": "file",
+									"name": "00 Vibe Coding 简介.md",
+									"hash": "+BJ3Uk9xgKrwMRJOJgF0firB0JTbWVm5k/QO2gbHrA4=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 15827
+								},
+								{
+									"type": "file",
+									"name": "01 快速上手 Vibe Coding.md",
+									"hash": "oEgec1tOruhtNsMx8fe7fqwSRqga1TY39mVDtVk/CE4=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 16064
+								},
+								{
+									"type": "file",
+									"name": "60 Vibe Coding 资源大全.md",
+									"hash": "t7dCFcP98ciCtv55VmTYNVNzHbhRu8H7oXWurmYMpb8=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 7580
+								},
+								{
+									"type": "file",
+									"name": "70 Vibe Coding 概念大全.md",
+									"hash": "gtFJRb9OzR67PDZsB7tMzkoqR96Vd7GOjdMreXw4yvY=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 16184
+								},
+								{
+									"type": "file",
+									"name": "90 Vibe Coding 常见问题和解决.md",
+									"hash": "9bHx1q2yrsUO3fADW6dfa1ixOY21nkcKqR2d1MqPbOo=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 17544
+								},
+								{
+									"type": "file",
+									"name": "README.md",
+									"hash": "q6V3TsOdpNu4So/EUzXynEVHvv62+9NYo+zpNPmyQ3E=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 7693
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "directory",
+					"name": "en",
+					"files": [
+						{
+							"type": "directory",
+							"name": "Vibe Coding 零基础教程",
+							"files": [
+								{
+									"type": "directory",
+									"name": "10 编程工具",
+									"files": [
+										{
+											"type": "directory",
+											"name": "工具实战",
+											"files": [
+												{
+													"type": "file",
+													"name": "Agent Skills：通用 AI 技能库.md",
+													"hash": "15ztGsouVRufXuo/4jowxmb/pYPQpgX388vO0Ia92Mc=",
+													"time": "1985-10-26T08:15:00.000Z",
+													"size": 14555
+												},
+												{
+													"type": "file",
+													"name": "Dify：零代码 AI 应用开发平台.md",
+													"hash": "2awqfPTiXUyDC/lEK1X7kMyj2m1ioyXtNNqCHC8CW+w=",
+													"time": "1985-10-26T08:15:00.000Z",
+													"size": 12924
+												},
+												{
+													"type": "file",
+													"name": "Gemini CLI 首测：免费开源很香，但坑点很多！.md",
+													"hash": "YWdZdJkSKiHu4gnxNydTQawjCVs1jiaI4ZFm2xZJXDI=",
+													"time": "1985-10-26T08:15:00.000Z",
+													"size": 14438
+												},
+												{
+													"type": "file",
+													"name": "OpenCode：开源免费的 AI 命令行工具实测.md",
+													"hash": "tMy33LbwRpT0gmt8BUrLEM3lwhIYIT2zlSepNCu7GAw=",
+													"time": "1985-10-26T08:15:00.000Z",
+													"size": 17152
+												},
+												{
+													"type": "file",
+													"name": "OpenSpec：轻量规范开发框架.md",
+													"hash": "ffl9jY3dDs87MMdthaFPHNKWcQ1jatDTV24mMhXmTHM=",
+													"time": "1985-10-26T08:15:00.000Z",
+													"size": 7809
+												},
+												{
+													"type": "file",
+													"name": "Spec-kit：规范驱动开发框架.md",
+													"hash": "VK4PDN5Sthl/4RC+gvKy1zAlAeTdqs9ucI8wJZjvDDQ=",
+													"time": "1985-10-26T08:15:00.000Z",
+													"size": 10428
+												},
+												{
+													"type": "file",
+													"name": "Superpowers：核心技能库.md",
+													"hash": "FRCibjyI73EHKXTmCU5oMJi7zD2w7TI+lB2lJkbpzoI=",
+													"time": "1985-10-26T08:15:00.000Z",
+													"size": 8433
+												},
+												{
+													"type": "file",
+													"name": "TRAE SOLO：AI 主导的全栈开发工具.md",
+													"hash": "ETfhEWlfEJoXQ93YFcxi//134+TztidYmy4Bg9s+4Nk=",
+													"time": "1985-10-26T08:15:00.000Z",
+													"size": 18053
+												}
+											]
+										},
+										{
+											"type": "file",
+											"name": "00 AI 编程工具大全.md",
+											"hash": "h0Wxhp8XJd5uI8RogUNY54Fa2QMZL/mrjyPmq4CO4PM=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 8094
+										},
+										{
+											"type": "file",
+											"name": "01 AI 模型选择指南.md",
+											"hash": "Q8kcxcdm2Y7WCFXhj1f1jmZXYkY1KYWSepVs0ZPs9VQ=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 15390
+										},
+										{
+											"type": "file",
+											"name": "02 AI 零代码平台.md",
+											"hash": "MncexK9GNaQJCG2zQIDKXdazjTVDUQCdV0DkAxO37ro=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 18391
+										},
+										{
+											"type": "file",
+											"name": "03 AI 智能体平台.md",
+											"hash": "THAkaxIMOsx2qOFU1vEyMxaP+fzLQND3qxr34OWUyCw=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 14935
+										},
+										{
+											"type": "file",
+											"name": "04 AI 代码编辑器.md",
+											"hash": "9SAFz/cuvyGgRthKC1C6g8rkdZbeXBz0uENMyfCUT8c=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 18830
+										},
+										{
+											"type": "file",
+											"name": "05 AI 命令行编程工具.md",
+											"hash": "l7inBf2tqeCnnMiwYCizAMTCYVX1DQGOM/Gztgt/MHQ=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 18995
+										},
+										{
+											"type": "file",
+											"name": "06 AI IDE 插件.md",
+											"hash": "CrdtospfY2IygPpHnALMm7tsg/SmKpSL6lIGkSOleks=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 10252
+										},
+										{
+											"type": "file",
+											"name": "08 AI 辅助工具集.md",
+											"hash": "Q3Ip6jK+j3nMO4+uMMFkN74UizUWt+bCLvv0aERWMMg=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 17606
+										},
+										{
+											"type": "file",
+											"name": "09 我的 AI 工具箱推荐.md",
+											"hash": "RCgnXsL7VeMzbemGp5EkBLGWCNll+fJ2R6FSXwl1GWY=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 16708
+										},
+										{
+											"type": "file",
+											"name": "10 优质 AI 编程扩展推荐.md",
+											"hash": "k22WMD7e3FWRaKU1HLxOdbRgwQCzDKFTQGbj5iO9DV8=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 16203
+										}
+									]
+								},
+								{
+									"type": "directory",
+									"name": "20 项目实战",
+									"files": [
+										{
+											"type": "directory",
+											"name": "鱼皮的原创项目",
+											"files": [
+												{
+													"type": "file",
+													"name": "AI 创意应用 - 互联网数字墓园项目.md",
+													"hash": "bnzcxpipCo+OjxoxeQv74wupAgZooQwKb3TiSQPKqXk=",
+													"time": "1985-10-26T08:15:00.000Z",
+													"size": 6526
+												},
+												{
+													"type": "file",
+													"name": "AI 创意应用 - 高考分数预测器项目.md",
+													"hash": "4JQtyXZ//VW9e+Md/N4yixPQ3Ncs78Ys+EqYjxkguTg=",
+													"time": "1985-10-26T08:15:00.000Z",
+													"size": 7069
+												},
+												{
+													"type": "file",
+													"name": "Kimi K2 - AI 文档阅读助手项目实战.md",
+													"hash": "c0SA5P8QK5r6/RAdeD0JLyDu326BKCaFYSA12g+lsv8=",
+													"time": "1985-10-26T08:15:00.000Z",
+													"size": 7392
+												},
+												{
+													"type": "file",
+													"name": "Spring AI - AI 超级智能体项目实战.md",
+													"hash": "hrHzEm97S31TgNqtNQsG9cpd1YwplEbTuxoT3QElkAU=",
+													"time": "1985-10-26T08:15:00.000Z",
+													"size": 11207
+												},
+												{
+													"type": "file",
+													"name": "TRAE - AI 学习英雄小程序实战.md",
+													"hash": "j6prPfwt3elLFiP9rjQv1kNF8zYmQ9TwX6Ypbt+x6BM=",
+													"time": "1985-10-26T08:15:00.000Z",
+													"size": 17493
+												},
+												{
+													"type": "file",
+													"name": "Vercel AI 网关 - AI 减压小能手项目实战.md",
+													"hash": "ME0DI8gpr9CRc7vbSafoh6EaITYdNEqtlW9d/WFDLA4=",
+													"time": "1985-10-26T08:15:00.000Z",
+													"size": 14141
+												}
+											]
+										},
+										{
+											"type": "file",
+											"name": "00 Vibe Coding 项目实战导读.md",
+											"hash": "Cy1x997cU7jE4I9tev7SwvvF6oy5PqtILnZDfpEnD7s=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 6992
+										},
+										{
+											"type": "file",
+											"name": "01 Vibe Coding 项目开发流程.md",
+											"hash": "9u1oc7SmPI79cN5MNjSX/kUQQ/YxtrqzSok+WvnioOM=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 19587
+										},
+										{
+											"type": "file",
+											"name": "02 Vibe Coding 个人工具开发.md",
+											"hash": "NZOoXSMn5wTeAlI05m/Ph/e3Yi9NR3nDDQmxBYlk5xw=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 20351
+										},
+										{
+											"type": "file",
+											"name": "03 Vibe Coding AI 应用开发.md",
+											"hash": "r8p85zQ0PPcEZ2b4zkp0pn8u2iiVQpziDSZKVmgVcNw=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 20097
+										},
+										{
+											"type": "file",
+											"name": "04 Vibe Coding 全栈应用开发.md",
+											"hash": "FXRyhr6i3D6joNTMIoB011iMRagdblfxoiv10BYCWQU=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 19569
+										},
+										{
+											"type": "file",
+											"name": "05 Vibe Coding 小程序开发.md",
+											"hash": "qO5o+gObKRGzhbZkkft0IwTR3/ybumGbCDokXl0/0og=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 19644
+										},
+										{
+											"type": "file",
+											"name": "06 项目部署上线教程.md",
+											"hash": "4LK7M1+bHUOyyqlp931vmxmlPRvkhq0EIlo3md1lPSY=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 15330
+										},
+										{
+											"type": "file",
+											"name": "10 Vibe Coding 项目灵感大全.md",
+											"hash": "Dsgs76NMM2UdGOnAAbvU6PW/hdZhiZ+LqXyWS5l4t2w=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 21501
+										},
+										{
+											"type": "file",
+											"name": "进阶 | 企业级 AI 编程实战项目.md",
+											"hash": "BHw1oblUsD5SOEqutmTHayt7lRfOMBC/XxtXDk9lSQ4=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 12159
+										},
+										{
+											"type": "file",
+											"name": "进阶 | 企业项目开发流程.md",
+											"hash": "JgxdU890VjyLeDl/nIvmVSwXmQSI8pzIpkwujAYEGkg=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 20278
+										}
+									]
+								},
+								{
+									"type": "directory",
+									"name": "30 经验技巧",
+									"files": [
+										{
+											"type": "file",
+											"name": "00 Vibe Coding 经验技巧总览.md",
+											"hash": "4ipQhVUVZQaHdenlh73G75e/icDdh13oQQNdvnszXSk=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 5535
+										},
+										{
+											"type": "file",
+											"name": "01 Vibe Coding 五大核心心法.md",
+											"hash": "YYjJjvlfLah8nRg3AqW6tFXoFvJUQmafzhhSJUGAmfw=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 16167
+										},
+										{
+											"type": "file",
+											"name": "02 Vibe Coding 对话工程技巧.md",
+											"hash": "r9hyGxyIP9XhsNNN67tDy4GDYyu2shR960enDvjbIwI=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 19239
+										},
+										{
+											"type": "file",
+											"name": "03 Vibe Coding 上下文管理技巧.md",
+											"hash": "Lj9p3h+PiXfFhJcHC+uoEvhD+Tz4U4IJ7uzbUVjBBe4=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 18518
+										},
+										{
+											"type": "file",
+											"name": "04 Vibe Coding 幻觉和死循环处理.md",
+											"hash": "b9aE+X5AJEJNDhtnKowzMQPcYne0FhQH0MgpBHg03vU=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 19118
+										},
+										{
+											"type": "file",
+											"name": "05 Vibe Coding 效率提升技巧.md",
+											"hash": "YjtUfKcyxgQ5ZyoEcZVIvaaQDUj1tEqucdlLFggVsKo=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 16943
+										},
+										{
+											"type": "file",
+											"name": "06 Vibe Coding 代码质量保障.md",
+											"hash": "iZ8UiV0J3cILl/p234ZUf/cGtx62mhePR8tEgeM8wGg=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 19044
+										},
+										{
+											"type": "file",
+											"name": "07 Vibe Coding 代码重构技巧.md",
+											"hash": "6VvcbX//pB0TfaUdt15syEDVJym9Pdt7HC/lMI9XCyY=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 18487
+										},
+										{
+											"type": "file",
+											"name": "08 Vibe Coding 性能优化技巧.md",
+											"hash": "a483+r/oHBy8XJTbpKpy5soNCgkfzniTEMcDnmGuoqw=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 18792
+										},
+										{
+											"type": "file",
+											"name": "09 Vibe Coding 安全防护技巧.md",
+											"hash": "pipiSeTHL3Bf9dASczAYHxjb305owPef3lstzAQV/hE=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 16079
+										},
+										{
+											"type": "file",
+											"name": "10 Vibe Coding 成本控制技巧.md",
+											"hash": "keLn1OByLGAhpPHWgWCbFADSH4pBHm710ceD667Jx3Y=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 16751
+										},
+										{
+											"type": "file",
+											"name": "11 Vibe Coding 团队协作技巧.md",
+											"hash": "F+9+6I2pDe8DCZejQR+u+LzEZz+zXNhgLGGgikDcP1g=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 19339
+										},
+										{
+											"type": "file",
+											"name": "12 Vibe Coding 网站美化技巧.md",
+											"hash": "qXXG2RIdRviYFwYr64Rsv4QR7lFvsq3t4tE/sCfV5GA=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 14816
+										}
+									]
+								},
+								{
+									"type": "directory",
+									"name": "40 编程学习",
+									"files": [
+										{
+											"type": "file",
+											"name": "01 编程学习路线.md",
+											"hash": "GArMUzkcaXeR2lIs3MMCFlE2L8LSRwTvbgu7/EpRcTg=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 4707
+										},
+										{
+											"type": "file",
+											"name": "02 编程知识百科.md",
+											"hash": "leipz3XbsdFEg/CXh3BZ4PmNUpivLEIJAhsdNBk8mU0=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 4158
+										},
+										{
+											"type": "file",
+											"name": "03 编程资源大全.md",
+											"hash": "fIWXMtLeS8ZHJaVZy4/zt7L2CymMYOse2/P+5PuEW8E=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 13062
+										},
+										{
+											"type": "file",
+											"name": "04 AI 编程技术.md",
+											"hash": "2R9AgXyWgxwoZj7g9TETg5uOQeqq2HTxm37wwEWzexQ=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 17515
+										},
+										{
+											"type": "file",
+											"name": "05 AI 绘图指南.md",
+											"hash": "igFkdZFBhZz4+ls7oO8logiXnlwi8RxVWqoPvLQvJk4=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 16180
+										},
+										{
+											"type": "file",
+											"name": "06 AI 应用开发面试题.md",
+											"hash": "E4L9O/Vs51lg0NJ8PE7GPPFfoR1jbJlJ4nD9m0f18mU=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 13138
+										},
+										{
+											"type": "file",
+											"name": "07 程序员简历模板.md",
+											"hash": "g/E+fJ6acvGmWbCKcLlKRjjPsRHdViaMa8buBswYkrk=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 9841
+										},
+										{
+											"type": "file",
+											"name": "08 程序员面试刷题.md",
+											"hash": "EdIdipeDlSE5ouy0Zxc8rRMAVSBMMvFPuEK01peidOU=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 12276
+										},
+										{
+											"type": "file",
+											"name": "09 程序员工作技巧.md",
+											"hash": "jp6ZHyntL29UtW2z2jeIgGb9/zKozZPeTPgU/sfGrec=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 14840
+										},
+										{
+											"type": "file",
+											"name": "10 程序员成长大法.md",
+											"hash": "wBAj0MVR9zHFeiVYkWxsZz0Jz9wDQUyYvOUD214r1ug=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 11168
+										},
+										{
+											"type": "file",
+											"name": "11 编程工具大全.md",
+											"hash": "rtKWHZl1d4hRprh5Vsb4MkCxllq1aRaH/a4yjbvWdiQ=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 7605
+										},
+										{
+											"type": "file",
+											"name": "AI 时代程序员必须做的 20 件事.md",
+											"hash": "isW0pjQ9z7zd96aRNLL4Zqpsd4O6eb/mEDBT2SB0uUc=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 8123
+										},
+										{
+											"type": "file",
+											"name": "MCP 服务开发.md",
+											"hash": "7MXGb1V3PuqhRb4hrnh+/5Dw/NkLCpll0EU4fYcoHj0=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 9130
+										},
+										{
+											"type": "file",
+											"name": "团队研发规范.md",
+											"hash": "mwXL+DOBAEStULqb1Yld2ahhqA5ByC/5u4nELwEPZC0=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 8844
+										}
+									]
+								},
+								{
+									"type": "directory",
+									"name": "50 产品变现",
+									"files": [
+										{
+											"type": "file",
+											"name": "00 产品变现导读.md",
+											"hash": "aWXfamenN5J8CgXNb4b7x3BnwmX2biOWjO3Gzdv1vck=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 6403
+										},
+										{
+											"type": "file",
+											"name": "01 为什么要做产品变现？.md",
+											"hash": "BgDEQwQEsxpOsULUOj1zyVoK7MJwFo3RMmLB+6AWa+Q=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 8937
+										},
+										{
+											"type": "file",
+											"name": "02 需求分析和产品规划.md",
+											"hash": "G4O2lsftpTJq4auI8khV6fAaJ5mtFUJaPHIVFzVeqdc=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 10252
+										},
+										{
+											"type": "file",
+											"name": "03 文档沉淀和知识管理.md",
+											"hash": "SacJV42/A5+EVzkWQ3ZfwTs4mDfgpFI8iJMpy6kgVaM=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 10302
+										},
+										{
+											"type": "file",
+											"name": "04 技术选型实战指南.md",
+											"hash": "zr5FGr1BWoodhCxgfm2PN44WMRfgmBGhz9b/a8uKQ+Y=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 16633
+										},
+										{
+											"type": "file",
+											"name": "05 系统架构设计实践.md",
+											"hash": "9JHrHjVQzLBxvofBdIVwqRxhN2zrkEA1nMVmgOVcc+w=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 16706
+										},
+										{
+											"type": "file",
+											"name": "06 项目研发流程选择.md",
+											"hash": "m7frEi84xakilRSuqsUk4nDmeuU4ouZjpFLFqqYhmAg=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 16647
+										},
+										{
+											"type": "file",
+											"name": "07 产品盈利模式设计.md",
+											"hash": "+WBVgEPL0Hc6iMu+d7w13v5c1K/x+mhOA9K0/Y2mFBI=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 10992
+										},
+										{
+											"type": "file",
+											"name": "08 产品付费策略设计.md",
+											"hash": "T3Qg0bH1WUY+opF0OY/wZnsbpghi1H9HL9spCawPPMs=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 14800
+										},
+										{
+											"type": "file",
+											"name": "09 SEO 搜索引擎优化实战.md",
+											"hash": "iFOGbO7/jDHDLrrq9kpzhJy8KNjFPALg6Ol+huHpVpo=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 14051
+										},
+										{
+											"type": "file",
+											"name": "我的个人站长实战经验.md",
+											"hash": "fZR6wLM3TQxX0sx5s1Trt4fod9cmA6Rl98VT7j30pws=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 17262
+										},
+										{
+											"type": "file",
+											"name": "我的自媒体涨粉运营之路.md",
+											"hash": "jMlgjcL+Lyy0+h4HL+EGqkqJ6DJpipgttdaOK7O0jss=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 16796
+										},
+										{
+											"type": "file",
+											"name": "我的自媒体起号经验.md",
+											"hash": "MOtCu7n4ZGnV4gbeQCBxkCYIc9TwvLLB1Tn9dlmSaTw=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 14227
+										},
+										{
+											"type": "file",
+											"name": "系统监控告警实践.md",
+											"hash": "mTIXabL99Vb+tycregmiXRIAkJGA3KQAmV9OC/AejLs=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 7578
+										},
+										{
+											"type": "file",
+											"name": "网站数据保护实践.md",
+											"hash": "/J/twZb4q5ptFZgVFlZtTb2RJ12oDje7bSTbixN0exE=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 7972
+										},
+										{
+											"type": "file",
+											"name": "网站数据分析实战.md",
+											"hash": "b8nKDRDk9IZsuCbOFLbzNugLj3PpIgGXfj7woOSa0eM=",
+											"time": "1985-10-26T08:15:00.000Z",
+											"size": 8368
+										}
+									]
+								},
+								{
+									"type": "file",
+									"name": "00 Vibe Coding 简介.md",
+									"hash": "73pQyHteIVLL3ACgRf2tyznuDCdkCavOICNWcJD4F3c=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 17866
+								},
+								{
+									"type": "file",
+									"name": "01 快速上手 Vibe Coding.md",
+									"hash": "GkFFfyFM00S4mRyFkEPqabvFc2HqBpDsBg6UsfOUCg0=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 17672
+								},
+								{
+									"type": "file",
+									"name": "60 Vibe Coding 资源大全.md",
+									"hash": "JcbTsjqZFpDHWReJRamE8ykMTkBURri1dl/1DeDpqLI=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 8462
+								},
+								{
+									"type": "file",
+									"name": "70 Vibe Coding 概念大全.md",
+									"hash": "LJFqYbKihsZNiMSzYHdhw3k4I0DqrapuzeR0FPXKrZQ=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 19587
+								},
+								{
+									"type": "file",
+									"name": "90 Vibe Coding 常见问题和解决.md",
+									"hash": "QUMKEa+3qeOxhMooyMQX8fsn9zD+36l4quD76djtqes=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 20016
+								},
+								{
+									"type": "file",
+									"name": "README.md",
+									"hash": "uiGj52LoIHkoItxBTo71bhLwBx8quWbsbuEHTNq177g=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 3337
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "directory",
+			"name": "Vibe Coding 零基础教程",
+			"files": [
+				{
+					"type": "directory",
+					"name": "10 编程工具",
+					"files": [
+						{
+							"type": "directory",
+							"name": "工具实战",
+							"files": [
+								{
+									"type": "file",
+									"name": "Agent Skills：通用 AI 技能库.md",
+									"hash": "PWpJHhWBy8gvrH4DKOk2/7NwxYNgNjrZfSHIsNl2CvA=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 23736
+								},
+								{
+									"type": "file",
+									"name": "Dify：零代码 AI 应用开发平台.md",
+									"hash": "5fJgyXbaeiuLQAmr/lCK1Fi6PkbmVTSrvK3tR1yU+9Q=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 12366
+								},
+								{
+									"type": "file",
+									"name": "Gemini CLI 首测：免费开源很香，但坑点很多！.md",
+									"hash": "/qKGAK7VItklReEr8jZg2jQHZmTydNFJCQQlqBrRU+E=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 16926
+								},
+								{
+									"type": "file",
+									"name": "GLM-5 + OpenClaw：打造你的 AI 伴侣.md",
+									"hash": "H0umxxXPsX27oyX/oRWRhM2acOdJb0nGIvRnVKO3PQM=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 29606
+								},
+								{
+									"type": "file",
+									"name": "OpenClaw：部署你的 AI 数字员工.md",
+									"hash": "tA3mWPdjnXY/eTiHrOrWY09GUba27QYfqm2SPAXI9E4=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 16026
+								},
+								{
+									"type": "file",
+									"name": "OpenCode：开源免费的 AI 命令行工具实测.md",
+									"hash": "wMI0jfzlz7J/QruglIE3428BG1hzGFxlSgk99HEujR0=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 17662
+								},
+								{
+									"type": "file",
+									"name": "OpenSpec：轻量规范开发框架.md",
+									"hash": "Gmiy3WU6QyTJ2KFI34euXZe++xK2Y1jAvkl4VGT4h7k=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 6873
+								},
+								{
+									"type": "file",
+									"name": "Remotion：用 AI 编程做动画视频.md",
+									"hash": "sLdwZFTxAoHgvdaJuz8/m6f4PtVSBNPCAIPagmXPfEs=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 11068
+								},
+								{
+									"type": "file",
+									"name": "Spec-kit：规范驱动开发框架.md",
+									"hash": "WIQKnTDuvvxl2j7cTXz/VCgkxfhsxHYVvbGBbo/zT6Q=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 9181
+								},
+								{
+									"type": "file",
+									"name": "Superpowers：核心技能库.md",
+									"hash": "QbFBxv77JAmwYNd0onfFWh9rgAT7pxZtE4dlVFbCy6o=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 7813
+								},
+								{
+									"type": "file",
+									"name": "TRAE SOLO：AI 主导的全栈开发工具.md",
+									"hash": "C+J2PuCmmPHQBtLOI9JCc93ddyHnwjwDtuV1umFs/cA=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 18909
+								}
+							]
+						},
+						{
+							"type": "file",
+							"name": "00 AI 编程工具大全.md",
+							"hash": "7OSQmAG5wy/y6IWv3/BrXqk+H1/+WPC6zn1ofu3ucyc=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 7053
+						},
+						{
+							"type": "file",
+							"name": "01 AI 模型选择指南.md",
+							"hash": "zIS4c/yIZDVU538LQXdTmtTuNYeF1bHNi53tw0I4vYM=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 15006
+						},
+						{
+							"type": "file",
+							"name": "02 AI 零代码平台.md",
+							"hash": "cuD/2rnefr3/ekCpY6cDyjVh1Fvqc3Mfbk1YbgFlk34=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 15933
+						},
+						{
+							"type": "file",
+							"name": "03 AI 智能体平台.md",
+							"hash": "VYJsuG8ooIhJghJdrXSqKLszu0iMzIW+InN2km3oGHQ=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 13651
+						},
+						{
+							"type": "file",
+							"name": "04 AI 代码编辑器.md",
+							"hash": "CMT4BNOTLu8ZdbKxstYmMKIOqrKbrgOK3NPlykQSPdA=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 19345
+						},
+						{
+							"type": "file",
+							"name": "05 AI 命令行编程工具.md",
+							"hash": "jH1g9i7nuJnIwchtXWLcJyWME3tbnsZ1ZlWsooUw/1M=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 18503
+						},
+						{
+							"type": "file",
+							"name": "06 AI IDE 插件.md",
+							"hash": "ecDOqleHs5x4bCQ2kyGGTlXs7yEWJpV2+ApvvZL7QmQ=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 9782
+						},
+						{
+							"type": "file",
+							"name": "08 AI 辅助工具集.md",
+							"hash": "bUz099Uyk4ctycgz7hwBcxGm45s41Ns9r4N/zyfq5A8=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 25309
+						},
+						{
+							"type": "file",
+							"name": "09 我的 AI 工具箱推荐.md",
+							"hash": "oVibD+3xxJcBvjHzejobW86qSyGDq/Qqok2ED68GlQY=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 15316
+						},
+						{
+							"type": "file",
+							"name": "10 优质 AI 编程扩展推荐.md",
+							"hash": "EL+u37UP2tcpms+Q7zu/C9Q4pPY00Er0EeZQsRVmuPM=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 54054
+						}
+					]
+				},
+				{
+					"type": "directory",
+					"name": "20 项目实战",
+					"files": [
+						{
+							"type": "directory",
+							"name": "鱼皮的原创项目",
+							"files": [
+								{
+									"type": "file",
+									"name": "AI 创意应用 - 互联网数字墓园项目.md",
+									"hash": "S3gwVN2SCdDFE8qp/01Tq6PpZDET7ND3vMROsYU4OlA=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 5926
+								},
+								{
+									"type": "file",
+									"name": "AI 创意应用 - 高考分数预测器项目.md",
+									"hash": "MUrou57wIj/D28ghoXp7tBZHTF40/G6oS3Yf1hlj0AA=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 5881
+								},
+								{
+									"type": "file",
+									"name": "Cursor + Cordova - 表情包生成器 APP 项目实战.md",
+									"hash": "yLie9qxHl/rzh6PvDE5vzLlBrcS0SH+Sj/6W0wYospc=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 20263
+								},
+								{
+									"type": "file",
+									"name": "Cursor + LangChain4j - AI 程序员技术练兵场项目实战.md",
+									"hash": "2PxDyry7FeUkwi9ifR4aMFFVfpgCwukfZIW5xHSwlgk=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 8243
+								},
+								{
+									"type": "file",
+									"name": "Cursor + LangChain4j - AI 编程助手项目实战.md",
+									"hash": "JaMU0WfMIXetDBMLguzJt2O21A5jKFB3tN3ldz8LNsw=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 55898
+								},
+								{
+									"type": "file",
+									"name": "DeepSeek + 火山 - AI 海龟汤游戏项目实战.md",
+									"hash": "FOMsKQkbAEi2TnRjYPUcmPMsEDRIQu9dPdG0KpTg8w4=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 5122
+								},
+								{
+									"type": "file",
+									"name": "GLM + Claude Code - AI 命令行编程工具项目实战.md",
+									"hash": "DwUGFjQTuiL3YtDgg+fwUMwoHql7Lbtno9BGPPLR7SQ=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 15441
+								},
+								{
+									"type": "file",
+									"name": "Kimi K2 - AI 文档阅读助手项目实战.md",
+									"hash": "DJPKLkVXmQIYBfj5yedfg78a61L0kMf8NokdwE2MTMI=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 6398
+								},
+								{
+									"type": "file",
+									"name": "LangChain4j + 多智能体 - AI 零代码应用生成平台项目实战.md",
+									"hash": "kFiBhnORCkMX6D7eTbRnWgdg9eCW2cHc8Qf5vv8+Gzg=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 9384
+								},
+								{
+									"type": "file",
+									"name": "Spring AI - AI 超级智能体项目实战.md",
+									"hash": "IZmSBOMW721FMxLtGn3S/ZNwGy+aXA2NwI/EsKL8oBw=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 9534
+								},
+								{
+									"type": "file",
+									"name": "TRAE - AI 学习英雄小程序实战.md",
+									"hash": "9HuMNr6+oIKJY8d/R81kCgsHxG6DQgZOczxxwujRpGM=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 19486
+								},
+								{
+									"type": "file",
+									"name": "Vercel AI 网关 - AI 减压小能手项目实战.md",
+									"hash": "8oc7ovZIZPC2nNNtYYsqPbGD7IPo1piqoT2YU5hHvM0=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 12743
+								}
+							]
+						},
+						{
+							"type": "file",
+							"name": "00 Vibe Coding 项目实战导读.md",
+							"hash": "YyqTPf1y7IF5QjeXkdXCqKxKWtCnKQXhTvz43T0oE3I=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 6012
+						},
+						{
+							"type": "file",
+							"name": "01 Vibe Coding 项目开发流程.md",
+							"hash": "wcKLXQ4cRdvtgTCnwRhjgVtxoUqmpewz3R6UUS3RP8k=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 24035
+						},
+						{
+							"type": "file",
+							"name": "02 Vibe Coding 个人工具开发.md",
+							"hash": "ozW4Eq8I4+BZ3is0CR7V75Ca+NuCqOA3/cAjgO2mOzA=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 21992
+						},
+						{
+							"type": "file",
+							"name": "03 Vibe Coding AI 应用开发.md",
+							"hash": "e4Q6LP5/W7IEev9TFXIMYGM4lYxUEOP4sXWLvIB3qJQ=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 27566
+						},
+						{
+							"type": "file",
+							"name": "04 Vibe Coding 全栈应用开发.md",
+							"hash": "S9leU6/c03q75E2FIOxvumca7FOWegIe0BWpBaXWo80=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 21644
+						},
+						{
+							"type": "file",
+							"name": "05 Vibe Coding 小程序开发.md",
+							"hash": "zHuR/a6pyI+hwROVwhSJxBLTHIh7i1hRgftkeDPK2Z0=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 23194
+						},
+						{
+							"type": "file",
+							"name": "06 项目部署上线教程.md",
+							"hash": "maN1Gh0vjSh4KxV2//hwDBULS32gD04p4TSwXW+utn4=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 20244
+						},
+						{
+							"type": "file",
+							"name": "10 Vibe Coding 项目灵感大全.md",
+							"hash": "zJpOdXc15jm3wOm9p97fFQT2RVp6znTaexCQ8j5TLBE=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 35343
+						},
+						{
+							"type": "file",
+							"name": "进阶 | 企业级 AI 编程实战项目.md",
+							"hash": "5wLvXNTdBcxvjFUTtCvDiERk/CfPpjC+lLa0RXjyQhk=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 10206
+						},
+						{
+							"type": "file",
+							"name": "进阶 | 企业项目开发流程.md",
+							"hash": "KbmhPEqR2hjY45zAvLyTsr2lCzmfJiO/oRdzM/3+Nfc=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 26374
+						}
+					]
+				},
+				{
+					"type": "directory",
+					"name": "30 经验技巧",
+					"files": [
+						{
+							"type": "file",
+							"name": "00 Vibe Coding 经验技巧总览.md",
+							"hash": "IvbzRvcgV3o/V2+kIq5ByBi4H7gO3f7x/DnXHtrWzcQ=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 4860
+						},
+						{
+							"type": "file",
+							"name": "01 Vibe Coding 五大核心心法.md",
+							"hash": "0mj2wnAq/QNeg8JWUQ0zMpBvY9Xms4AovbMLxbTLjMM=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 16533
+						},
+						{
+							"type": "file",
+							"name": "02 Vibe Coding 对话工程技巧.md",
+							"hash": "M50idOWR6V7rBV5YnhnzRyIze39018Yr+5rXKe3yILU=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 21061
+						},
+						{
+							"type": "file",
+							"name": "03 Vibe Coding 上下文管理技巧.md",
+							"hash": "8fXWq31aFP6pPfCzqgpWZfnaXLSUCk/8W1+EBSdkUJc=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 18349
+						},
+						{
+							"type": "file",
+							"name": "04 Vibe Coding 幻觉和死循环处理.md",
+							"hash": "MFRioHYLYXBu7K95BWq2qpFuffP+nbG1QvilXEZxb2Q=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 18449
+						},
+						{
+							"type": "file",
+							"name": "05 Vibe Coding 效率提升技巧.md",
+							"hash": "DOFcsSI1GNM5YoRDHh7Qws0N33dXQVQGArRbfsRaJiU=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 26611
+						},
+						{
+							"type": "file",
+							"name": "06 Vibe Coding 代码质量保障.md",
+							"hash": "zJeq5HmSa/P7YtwP7XZUlI500W4Hkw1WUHw5RuGIJ4M=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 24188
+						},
+						{
+							"type": "file",
+							"name": "07 Vibe Coding 代码重构技巧.md",
+							"hash": "151WJUr8LyK6fTdmLzBL4YlV99rbdpBn1irfU3Qbh4E=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 19693
+						},
+						{
+							"type": "file",
+							"name": "08 Vibe Coding 性能优化技巧.md",
+							"hash": "T48LywxBY6+VlVZApaBCv/0fQOOAwhiCxvAyiirFX2w=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 23146
+						},
+						{
+							"type": "file",
+							"name": "09 Vibe Coding 安全防护技巧.md",
+							"hash": "2P+GPZbAoWMRzwZthOPL+d1uiFvXf0JoaIa/h0eNyS0=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 14790
+						},
+						{
+							"type": "file",
+							"name": "10 Vibe Coding 成本控制技巧.md",
+							"hash": "BoUKn0MY9tB9kFqB3Rg5o3hCVdve1QI1SuMOmVMzFw8=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 18275
+						},
+						{
+							"type": "file",
+							"name": "11 Vibe Coding 团队协作技巧.md",
+							"hash": "fcAGfvlv+kIkJUlvBQPAdPHiXShnNPxTDDrrYnteBJ4=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 20308
+						},
+						{
+							"type": "file",
+							"name": "12 Vibe Coding 网站美化技巧.md",
+							"hash": "kQ5hQuD8CS7hzKbuRA3DrTBXHUEgMlUwsrh3CbHzmVo=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 25993
+						}
+					]
+				},
+				{
+					"type": "directory",
+					"name": "40 编程学习",
+					"files": [
+						{
+							"type": "file",
+							"name": "01 编程学习路线.md",
+							"hash": "p/MIztxs4GFqMal2ZR4lR6wJH64TBVNm55Csqr8nvQI=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 4188
+						},
+						{
+							"type": "file",
+							"name": "02 编程知识百科.md",
+							"hash": "nqhRt6jTPGGXrJw2FMvnRV3LtuC1YZiGBYRcNrbFkXo=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 3458
+						},
+						{
+							"type": "file",
+							"name": "03 编程资源大全.md",
+							"hash": "ahRpaSW62BKhUUwjzcjxYJ1Vvq+bav2469xW8oyu9FY=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 10800
+						},
+						{
+							"type": "file",
+							"name": "04 AI 编程技术.md",
+							"hash": "8xXmaaKJmmKGVMq3MsXKitMiZmfwFaAQa0nqoB+4NdI=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 15021
+						},
+						{
+							"type": "file",
+							"name": "05 AI 绘图指南.md",
+							"hash": "5JFnQI91hYD92DVjDDnxbSfnv7m29Yg3ULaJtl9s1Dw=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 14325
+						},
+						{
+							"type": "file",
+							"name": "06 AI 应用开发面试题.md",
+							"hash": "5nYHJY3+z2Q9+DIcgYSBo5vWWvQryTc1q2HdgGh9kUA=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 11198
+						},
+						{
+							"type": "file",
+							"name": "07 程序员简历模板.md",
+							"hash": "LgbybC+EcwVdRbltWBa+qtvBZ6aahUev6v0OTENnFn0=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 8836
+						},
+						{
+							"type": "file",
+							"name": "08 程序员面试刷题.md",
+							"hash": "pZpaCAao4cFCohZTv8Vgqnm3LNqd3HZLbVLn83U1ZeA=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 10114
+						},
+						{
+							"type": "file",
+							"name": "09 程序员工作技巧.md",
+							"hash": "Yi6evSeV65DdXGF/lgTKGPa/JbEX/T0CZLaYlTWKLYs=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 14285
+						},
+						{
+							"type": "file",
+							"name": "10 程序员成长大法.md",
+							"hash": "9RJkwtLOttHEsGnB11zSHk7ugIB6zjGLBbXXtwogOJg=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 11217
+						},
+						{
+							"type": "file",
+							"name": "11 编程工具大全.md",
+							"hash": "1SCkivYf6oB7rDk22gQqmVv/YrjhE74cej8SWKA3I48=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 6525
+						},
+						{
+							"type": "file",
+							"name": "AI 时代程序员必须做的 20 件事.md",
+							"hash": "3ItNZ6H/pqMk8EaOSMJn8Gz8URxH1ImMicOBhaez+W4=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 7411
+						},
+						{
+							"type": "file",
+							"name": "MCP 服务开发.md",
+							"hash": "r0dFP99hzdePrTwE7Sz6m3bMZ4fDvDAkOBLbaN9uDGw=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 8331
+						},
+						{
+							"type": "file",
+							"name": "团队研发规范.md",
+							"hash": "awEZVMGmYpigRqPeMZbvWDV6Owet57dujqSQI1Lcek4=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 7304
+						}
+					]
+				},
+				{
+					"type": "directory",
+					"name": "50 产品变现",
+					"files": [
+						{
+							"type": "file",
+							"name": "00 产品变现导读.md",
+							"hash": "wAPp7WlwlVxTtX+l+aM7N/KLHP18cPHNgcXZ0MDaWS8=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 5584
+						},
+						{
+							"type": "file",
+							"name": "01 为什么要做产品变现？.md",
+							"hash": "x1+27l4TgePIX66xasR8KDSeSQ2OeXhBk6yi4uHBDP8=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 9664
+						},
+						{
+							"type": "file",
+							"name": "02 需求分析和产品规划.md",
+							"hash": "Vmhepr0jG1nL+ktnjQILfZ+u2PesBznxMcR955HYYT0=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 10557
+						},
+						{
+							"type": "file",
+							"name": "03 文档沉淀和知识管理.md",
+							"hash": "3+gzmMLkVMVeeEKG9e4cnyLK9bkV1rZ7p9LWMA7FLqk=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 18212
+						},
+						{
+							"type": "file",
+							"name": "04 技术选型实战指南.md",
+							"hash": "7wDnH88aFZ0evJ45kmUX3XrWKYyZcjCPoXBPU3KPvOg=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 19298
+						},
+						{
+							"type": "file",
+							"name": "05 系统架构设计实践.md",
+							"hash": "oE6Gx4weef4p10l9xlwbgC+39VyyOoHtrKZcHeBNTp8=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 15631
+						},
+						{
+							"type": "file",
+							"name": "06 项目研发流程选择.md",
+							"hash": "zWYcFuYeORvVc3lGlF3FfdfJGTBixSr3YFKfoQa18j8=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 17556
+						},
+						{
+							"type": "file",
+							"name": "07 产品盈利模式设计.md",
+							"hash": "xEhXGP4U8+2f/zPdMG9DtdcOf0ly9AkRNcbgi9TC4QA=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 10925
+						},
+						{
+							"type": "file",
+							"name": "08 产品付费策略设计.md",
+							"hash": "2YCREvZztVNCy81EpxJOzFPd4BZ6SuArHyUcTK3VkqQ=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 14377
+						},
+						{
+							"type": "file",
+							"name": "09 SEO 搜索引擎优化实战.md",
+							"hash": "UpYeTU3bHCPQi5dsNXJeAwa/2uH2eqtXrpn4wmLSb18=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 12890
+						},
+						{
+							"type": "file",
+							"name": "云服务安全防护实践.md",
+							"hash": "lbLFtczlBtAUINvmH4+ogvbIgVidmj4YjHmeySsPLLk=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 10332
+						},
+						{
+							"type": "file",
+							"name": "我的 GitHub 涨星涨粉技巧.md",
+							"hash": "D1NcKrVDs+uB8qq8PN3h9arHgiex4WCLhY0OY0qayNk=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 6862
+						},
+						{
+							"type": "file",
+							"name": "我的个人站长实战经验.md",
+							"hash": "UHR7UCVoPb/dycGvRR3IyZ1jhizjEcwawNzjqRyDPus=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 15546
+						},
+						{
+							"type": "file",
+							"name": "我的自媒体涨粉运营之路.md",
+							"hash": "2kw5E/gDGNRvVc53ETRI2ImNahocXtyi95gdrWXxu9g=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 18877
+						},
+						{
+							"type": "file",
+							"name": "我的自媒体起号经验.md",
+							"hash": "65S5PzYr5403pkdll+dHhKa+AZgO74opt143odr8xkk=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 13387
+						},
+						{
+							"type": "file",
+							"name": "系统监控告警实践.md",
+							"hash": "GGJ5jG4umJc8WviIKAHCK4PqHIH8EEGzG9S7ms7X81o=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 9445
+						},
+						{
+							"type": "file",
+							"name": "网站数据保护实践.md",
+							"hash": "JVxSwEsvCcU0Q6LGBaLZzUVfh3VRY/Gfpo32pLb4OJM=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 7467
+						},
+						{
+							"type": "file",
+							"name": "网站数据分析实战.md",
+							"hash": "xW0rNQ85OAfZla6TN8JsOcANDWc6adi3VFxGBdfopUU=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 7655
+						}
+					]
+				},
+				{
+					"type": "file",
+					"name": "00 Vibe Coding 简介.md",
+					"hash": "WRwDDggjCvhDoFbtb+5av7sM600aZVzoUrslyLUH6kc=",
+					"time": "1985-10-26T08:15:00.000Z",
+					"size": 20243
+				},
+				{
+					"type": "file",
+					"name": "01 快速上手 Vibe Coding.md",
+					"hash": "MaZDuGXjDJHB1XC78t8pmPecw7hC6Zj7y6YHB0CvNjw=",
+					"time": "1985-10-26T08:15:00.000Z",
+					"size": 16853
+				},
+				{
+					"type": "file",
+					"name": "60 Vibe Coding 资源大全.md",
+					"hash": "/cuX4uS4Zc5zjl0RRzTfo7AAEMc9YWic0liEGDSMU3g=",
+					"time": "1985-10-26T08:15:00.000Z",
+					"size": 7488
+				},
+				{
+					"type": "file",
+					"name": "70 Vibe Coding 概念大全.md",
+					"hash": "yDp3t/pC4F2/pn0Cp1ZRTapnIjNln7tuQ/AgeBMFBR0=",
+					"time": "1985-10-26T08:15:00.000Z",
+					"size": 43959
+				},
+				{
+					"type": "file",
+					"name": "90 Vibe Coding 常见问题和解决.md",
+					"hash": "5+/YdspYIOC9m9vVruaP96H/26df9qKfm2N85g2CM+g=",
+					"time": "1985-10-26T08:15:00.000Z",
+					"size": 27552
+				},
+				{
+					"type": "file",
+					"name": "README.md",
+					"hash": "cE6jrLGNUzTDekiyap0QyfhncrCj1bJBRbIWy/oKH5U=",
+					"time": "1985-10-26T08:15:00.000Z",
+					"size": 7672
+				}
+			]
+		},
+		{
+			"type": "directory",
+			"name": "产品服务",
+			"files": [
+				{
+					"type": "directory",
+					"name": "产品",
+					"files": [
+						{
+							"type": "directory",
+							"name": "鱼聪明",
+							"files": [
+								{
+									"type": "file",
+									"name": "工具 - 无门槛 AI 对话绘画神器.md",
+									"hash": "a2CWkvKIDzWCpoL1uaUxGd/OoSxeFMlqLjXY9/6p1C8=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 6733
+								}
+							]
+						},
+						{
+							"type": "directory",
+							"name": "老鱼简历",
+							"files": [
+								{
+									"type": "file",
+									"name": "我做了个网站，帮你写出满分简历！.md",
+									"hash": "s4aUCBlpKexoZPXqDN7rvYrO9s8iHy0HYIumGchQwDw=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 9306
+								},
+								{
+									"type": "file",
+									"name": "我在简历上写了这个，超级加分！.md",
+									"hash": "KrhZ+KIF2jnRfI2EI/4YWrjIDTvJk1SK2Aq+/UAuc3w=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 8382
+								},
+								{
+									"type": "file",
+									"name": "要来了我们实习生的简历，仅供参考。。.md",
+									"hash": "0ykVAu+1AoRv17vyqC2H/3/hrw4tLabFUgf3iARxvEg=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 4698
+								}
+							]
+						},
+						{
+							"type": "directory",
+							"name": "剪切板助手",
+							"files": [
+								{
+									"type": "file",
+									"name": "工具 - 高颜值的剪切板助手.md",
+									"hash": "C2se12f4pyQrqmvAIy4fh34K4UI9YsPF6ejR6/CapBA=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 7859
+								}
+							]
+						},
+						{
+							"type": "directory",
+							"name": "代码小抄",
+							"files": [
+								{
+									"type": "file",
+									"name": "工具 - 简单易用的代码分享神器.md",
+									"hash": "1rvNAELCjJWx6WABiujxSsuZ8DdEptDZ69psjEtmjW0=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 4513
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "directory",
+					"name": "编程学习",
+					"files": [
+						{
+							"type": "directory",
+							"name": "编程宝典",
+							"files": [
+								{
+									"type": "file",
+									"name": "我的编程宝典网站上线啦！.md",
+									"hash": "xLJsAVdTLsUXmEX4aeRvc9Rt7qbVRPFsA7XY1jI238U=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 3937
+								}
+							]
+						},
+						{
+							"type": "directory",
+							"name": "后端求职突击-狂飙训练营",
+							"files": [
+								{
+									"type": "file",
+									"name": "150位，我们出成果了！.md",
+									"hash": "88xXbn2vrLtAHZ36pE+/SSmFD1lmSgEfV0/vF/bCrA8=",
+									"time": "1985-10-26T08:15:00.000Z",
+									"size": 6424
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "file",
+					"name": "README.md",
+					"hash": "DzfVjNnNhjtAIl0T4QgsvNEuxbP3AnSgnbYf6Jjc6VE=",
+					"time": "1985-10-26T08:15:00.000Z",
+					"size": 3615
+				},
+				{
+					"type": "file",
+					"name": "前端突击 - 前端面试训练营.md",
+					"hash": "LzUTSTIAvbaODnFGVReAC36Moqww4PcFg2PWXhIofKo=",
+					"time": "1985-10-26T08:15:00.000Z",
+					"size": 16157
+				},
+				{
+					"type": "file",
+					"name": "后端突击 - 狂飙后端训练营.md",
+					"hash": "Vuq8zTHXM6k93ft62CHBHXMleytF0pByOPWL3wUhsJo=",
+					"time": "1985-10-26T08:15:00.000Z",
+					"size": 20444
+				},
+				{
+					"type": "file",
+					"name": "嵌入式 - 零基础到就业课程.md",
+					"hash": "/gqKh2Jg3PtC7YWakVMRIDo0reAieSZjI9RLk9CNzI0=",
+					"time": "1985-10-26T08:15:00.000Z",
+					"size": 8183
+				},
+				{
+					"type": "file",
+					"name": "求职 - 帮你写好简历的神器.md",
+					"hash": "qwFpdvuA9gaEoKqpn08lVwAWA5YCbB5Xy03ANoaK6ZY=",
+					"time": "1985-10-26T08:15:00.000Z",
+					"size": 3517
+				},
+				{
+					"type": "file",
+					"name": "考研陪跑 - 编程导航计狗上岸.md",
+					"hash": "PLGMSIp3+n+toySQO/NaGapIcBH/8QgD0G+2T3fh1j4=",
+					"time": "1985-10-26T08:15:00.000Z",
+					"size": 9186
+				}
+			]
+		},
+		{
+			"type": "file",
+			"name": ".gitignore",
+			"hash": "jcAXB+eoIvGO6cCoFdUcZUjrXrDnp1Xjv+KdGpai30I=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 1900
+		},
+		{
+			"type": "file",
+			"name": "package.json",
+			"hash": "HIknt89vBSGgHC8ljjUE8UEt1znxgQrTwxqx4gSIRgU=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 994
+		},
+		{
+			"type": "file",
+			"name": "package-lock.json",
+			"hash": "VlOyZfuMiQoT1jV9iXVYTz291DlZRuH4hHyeB+DkVPg=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 1052895
+		},
+		{
+			"type": "file",
+			"name": "README.md",
+			"hash": "hcZdMyPQkN0g7LaSgJX7A0Eku/RKLCqDLfYPiPX40BI=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 12306
+		},
+		{
+			"type": "file",
+			"name": "作者.md",
+			"hash": "u0JkISIuxEow3po3mmpEPSvMhAqQ8DK7kaKuIlX9j30=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 5749
+		}
+	]
+}

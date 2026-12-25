@@ -1,0 +1,13 @@
+{
+  "name": "学习者",
+  "background": "完全零基础",
+  "daily_minutes": 120,
+  "goal": "系统掌握 AI 知识与编程",
+  "format": "本地网页看板 + 每日计划",
+  "start_date": "2026-12-25",
+  "source_repo": "https://github.com/liyupi/ai-guide",
+  "source_license": "CC BY-NC-SA 4.0",
+  "video_course": "https://bilibili.com/cheese/play/ss475098271",
+  "video_course_alt": "https://ai.codefather.cn/course/2087008226460565505",
+  "source_guide": "程序员鱼皮《Vibe Coding 零基础入门教程》"
+}
